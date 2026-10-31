@@ -318,7 +318,7 @@
         "publicationId": "b905-0414-1057-bb34"
       },
       {
-        "description": "Durante un Attacco a Distanza che coinvolga Armi con questa Regola Speciale, all'inizio del Passaggio del processo di Attacco a Distanza, quando dichiara l'Arma da utilizzare, il Giocatore Attaccante può selezionare una delle seguenti Regole Speciali da acquisire fino alla fine dell'Attacco a Distanza: ● Panico (1); ● Perforante (4+) ● Soppressione (2).",
+        "description": "Durante un Attacco a Distanza che coinvolga Armi con questa Regola Speciale, all'inizio del Passaggio del processo di Attacco a Distanza, quando dichiara l'Arma da utilizzare, il Giocatore Attaccante può selezionare una delle seguenti Regole Speciali da acquisire fino alla fine dell'Attacco a Distanza: ● Panico (1); ● Perforante (5+) ● Soppressione (2).",
         "name": "Selettore di Munizioni",
         "id": "1adf-7dde-c1ec-ce70",
         "hidden": false,
@@ -459,7 +459,7 @@
         "hidden": false
       },
       {
-        "description": "Se un Modello con questa Regola Speciale si unisce a un’Unità con il Tratto Solar Auxilia, le caratteristiche di Disciplina e Coraggio dei Modelli in quell’Unità non vengono ridotte di conseguenza.",
+        "description": "Se un Modello con questa Regola Speciale si unisce a un’Unità con il Tratto Solar Auxilia o Imperialis Militia, le caratteristiche di Disciplina e Coraggio dei Modelli in quell’Unità non vengono ridotte di conseguenza.",
         "name": "Maestro dell’Auxilia",
         "id": "da1d-168c-c688-80cb",
         "hidden": false
@@ -773,7 +773,7 @@
         "page": 1
       },
       {
-        "description": "Tutti i Tiri per Colpire effettuati nella Fase di Assalto che prendono di mira un’Unità che includa uno o più Modelli con questa Regola Speciale conteggiano sempre la Caratteristica Abilità di Combattimento maggioritaria dell’Unità Bersaglio come 3. Inoltre, un’Unità che includa Modelli con questa Regola Speciale può essere aggregata solo da Modelli con questa Regola Speciale.",
+        "description": "Tutti i Tiri per Colpire effettuati nella Fase di Assalto che prendono di mira un’Unità che includa uno o più Modelli con questa Regola Speciale conteggiano sempre la Caratteristica Abilità di Combattimento maggioritaria dell’Unità Bersaglio come 3. Inoltre, un’Unità che includa Modelli con questa Regola Speciale può aggregarsi o essere aggregata solo da Modelli con questa Regola Speciale.",
         "name": "Folli Famelici",
         "id": "c320-4fba-0a25-15ff",
         "hidden": false

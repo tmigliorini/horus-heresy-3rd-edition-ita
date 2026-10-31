@@ -473,7 +473,7 @@
         ],
         "rules": [
           {
-            "description": "Ogni volta che un Modello con questa Regola Speciale effettua uno Scatto o effettua un movimento di Posizionamento, considera la Caratteristica di Movimento di quel Modello come pari a 12.",
+            "description": "Ogni volta che un Modello con questa Regola Speciale effettua uno Scatto, considera la Caratteristica di Movimento di quel Modello come pari a 10.\nInoltre, aggiungi 2” alla distanza di qualsiasi Movimento di Posizionamento effettuato da un Modello con questa Regola Speciale.",
             "name": "Ombra del Mietitore",
             "id": "9b10-ba16-542e-6519",
             "hidden": false,

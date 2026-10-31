@@ -17421,6 +17421,15 @@
                 "type": "selectionEntryGroup",
                 "targetId": "31b5-9fab-39ba-b1ab",
                 "sortIndex": 1
+              },
+              {
+                "import": true,
+                "name": "Sottotipo Malefico",
+                "hidden": false,
+                "id": "5ee6-0275-ab0f-daba",
+                "type": "selectionEntry",
+                "targetId": "344d-734a-b71a-b759",
+                "sortIndex": 7
               }
             ],
             "type": "model",
@@ -17428,7 +17437,28 @@
             "name": "Pretore Saturnino",
             "hidden": false,
             "id": "0b24-87fb-26e8-13d2",
-            "sortIndex": 1
+            "sortIndex": 1,
+            "modifiers": [
+              {
+                "arg": ")",
+                "comment": "Sottotipo Malefico",
+                "field": "50fc-9241-d4a2-045b",
+                "type": "replace",
+                "value": ", Malefico)",
+                "conditions": [
+                  {
+                    "childId": "344d-734a-b71a-b759",
+                    "childName": "Sottotipo Malefico",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "unit",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ],
         "costs": [
@@ -44861,6 +44891,25 @@
                 "type": "add",
                 "value": "c504-9dfa-35d3-c98f",
                 "field": "category"
+              },
+              {
+                "arg": ")",
+                "comment": "Sottotipo Malefico",
+                "field": "50fc-9241-d4a2-045b",
+                "type": "replace",
+                "value": ", Malefico)",
+                "conditions": [
+                  {
+                    "childId": "344d-734a-b71a-b759",
+                    "childName": "Sottotipo Malefico",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "unit",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 1
+                  }
+                ]
               }
             ],
             "categoryLinks": [
@@ -46693,6 +46742,15 @@
                 "type": "selectionEntry",
                 "targetId": "fa20-82bc-c7de-9e97",
                 "sortIndex": 4
+              },
+              {
+                "import": true,
+                "name": "Sottotipo Malefico",
+                "hidden": false,
+                "id": "cb76-9ab6-e859-fd12",
+                "type": "selectionEntry",
+                "targetId": "344d-734a-b71a-b759",
+                "sortIndex": 11
               }
             ],
             "type": "model",
@@ -47316,6 +47374,25 @@
                 "type": "increment",
                 "value": 10,
                 "field": "9893-c379-920b-8982"
+              },
+              {
+                "arg": ")",
+                "comment": "Sottotipo Malefico",
+                "field": "50fc-9241-d4a2-045b",
+                "type": "replace",
+                "value": ", Malefico)",
+                "conditions": [
+                  {
+                    "childId": "344d-734a-b71a-b759",
+                    "childName": "Sottotipo Malefico",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "unit",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 1
+                  }
+                ]
               }
             ],
             "selectionEntryGroups": [
@@ -47815,6 +47892,15 @@
                 "type": "selectionEntryGroup",
                 "targetId": "31b5-9fab-39ba-b1ab",
                 "sortIndex": 1
+              },
+              {
+                "import": true,
+                "name": "Sottotipo Malefico",
+                "hidden": false,
+                "id": "13b0-7dc6-22cb-2bb1",
+                "type": "selectionEntry",
+                "targetId": "344d-734a-b71a-b759",
+                "sortIndex": 5
               }
             ],
             "type": "model",
@@ -122336,6 +122422,15 @@
                 "type": "selectionEntryGroup",
                 "targetId": "e1d9-d2ce-e0fe-4f54",
                 "sortIndex": 2
+              },
+              {
+                "import": true,
+                "name": "Sottotipo Malefico",
+                "hidden": false,
+                "id": "d41f-6c2a-9b58-3e07",
+                "type": "selectionEntry",
+                "targetId": "344d-734a-b71a-b759",
+                "sortIndex": 8
               }
             ],
             "selectionEntryGroups": [
@@ -123193,6 +123288,25 @@
                 "type": "set",
                 "value": "Pretore su Scimitar",
                 "field": "name"
+              },
+              {
+                "arg": ")",
+                "comment": "Sottotipo Malefico",
+                "field": "50fc-9241-d4a2-045b",
+                "type": "replace",
+                "value": ", Malefico)",
+                "conditions": [
+                  {
+                    "childId": "344d-734a-b71a-b759",
+                    "childName": "Sottotipo Malefico",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "unit",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 1
+                  }
+                ]
               }
             ],
             "type": "model",
@@ -205650,6 +205764,160 @@
         "hidden": false,
         "id": "5ff1-111c-0f18-f8ce",
         "sortIndex": 139
+      },
+      {
+        "constraints": [
+          {
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "id": "2bbd-6acb-1068-fd5c"
+          }
+        ],
+        "costs": [
+          {
+            "name": "Point(s)",
+            "typeId": "9893-c379-920b-8982",
+            "value": 20
+          },
+          {
+            "name": "Reaction Point(s)",
+            "typeId": "c9ba-097e-c47f-ecc2",
+            "value": 0
+          },
+          {
+            "name": "Auxiliary Detachment(s)",
+            "typeId": "3e8e-05ee-be52-12d6",
+            "value": 0
+          },
+          {
+            "name": "Apex Detachment(s)",
+            "typeId": "159d-855c-533d-f592",
+            "value": 0
+          },
+          {
+            "name": "Combined Warlord and Lord of War Points",
+            "typeId": "14bd-cad0-cd3d-8b23",
+            "value": 0
+          },
+          {
+            "name": "Mech LB",
+            "typeId": "7275-cbe8-a563-7152",
+            "value": 0
+          },
+          {
+            "name": "Tank Detachments",
+            "typeId": "2cdf-186c-a655-d907",
+            "value": 0
+          },
+          {
+            "name": "ZM Primary Detachment",
+            "typeId": "37ff-b26e-18a9-7f57",
+            "value": 0
+          }
+        ],
+        "rules": [
+          {
+            "description": "Se parte di un Distaccamento Primario di un’Armata con la Fedeltà Traditore, questo Modello può prendere il Sottotipo Malefico, per +20 punti.",
+            "name": "Sottotipo Malefico",
+            "id": "bfb9-8812-f3f4-bedd",
+            "hidden": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "add",
+            "value": "2de1-ddd6-ebb4-10df",
+            "field": "category"
+          },
+          {
+            "conditionGroups": [
+              {
+                "conditions": [
+                  {
+                    "type": "equalTo",
+                    "value": 0,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "e1e1-a344-d3e2-0b91",
+                    "childName": "Lealista",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "conditionGroups": [
+                  {
+                    "conditions": [
+                      {
+                        "childId": "8f12-c30a-6c20-6296",
+                        "childName": "Distaccamento Principale della Crociata",
+                        "field": "forces",
+                        "includeChildSelections": true,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1792-ddc3-0761-cccd",
+                        "childName": "Principale - Distaccamento Principale da Crociata",
+                        "field": "forces",
+                        "includeChildSelections": true,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "33cf-087a-39ee-2532",
+                        "childName": "Principale - Forza d’Attacco Zone Mortalis",
+                        "field": "forces",
+                        "includeChildSelections": true,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a4bf-9629-2065-4885",
+                        "childName": "Principale - Bastione Zone Mortalis",
+                        "field": "forces",
+                        "includeChildSelections": true,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "e46a-e7a0-2dfe-66cf",
+                        "childName": "Principale - Spezzalinee Zone Mortalis",
+                        "field": "forces",
+                        "includeChildSelections": true,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ],
+                    "type": "or"
+                  }
+                ],
+                "type": "and"
+              }
+            ],
+            "type": "set",
+            "value": false,
+            "field": "hidden"
+          }
+        ],
+        "type": "upgrade",
+        "import": true,
+        "name": "Sottotipo Malefico",
+        "hidden": true,
+        "id": "344d-734a-b71a-b759"
       }
     ],
     "entryLinks": [
@@ -220283,7 +220551,7 @@
             ],
             "rules": [
               {
-                "description": "Questo Vantaggio Primario può essere selezionato solo per Unità di un’Armata con Fedeltà Traditore. Tutti i Modelli dell’Unità selezionata per riempire il Riquadro Principale ottengono il Sottotipo Malefico.",
+                "description": "Questo Vantaggio Primario può essere selezionato solo per Unità non-Veicolo di un’Armata con Fedeltà Traditore. Tutti i Modelli dell’Unità selezionata per riempire il Riquadro Principale ottengono il Sottotipo Malefico.",
                 "name": "Veri Credenti",
                 "id": "a33a-8552-323c-e8be",
                 "hidden": true
