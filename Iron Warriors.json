@@ -3173,7 +3173,7 @@
           {
             "characteristics": [
               {
-                "$text": "Quando un Attacco a Distanza effettuato da un’Unità che include Modelli con un omniscopio infligge Colpi (esclusi i Colpi di attacchi risolti Alla Cieca), non possono essere effettuati Tiri Copertura contro quei Colpi.",
+                "$text": "Non possono essere effettuati Tiri Copertura contro i Colpi non Alla Cieca derivanti da un Attacco a Distanza di un’Unità che includa un qualsiasi Modello con un omniscopio.",
                 "name": "Descrizione",
                 "typeId": "9944-2f6d-d61b-03b5"
               }
