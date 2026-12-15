@@ -10508,7 +10508,25 @@
         "hidden": false,
         "id": "37a0-e9fb-e17c-cd83",
         "type": "selectionEntry",
-        "targetId": "fa6f-2652-34c9-2ea2"
+        "targetId": "fa6f-2652-34c9-2ea2",
+        "modifiers": [
+          {
+            "conditions": [
+              {
+                "type": "instanceOf",
+                "value": 1,
+                "field": "forces",
+                "scope": "force",
+                "childId": "ca00-0000-0000-000b",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ],
+            "type": "set-primary",
+            "value": "a38e-50ff-310f-f19e",
+            "field": "category"
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -10552,7 +10570,25 @@
         "hidden": false,
         "id": "2755-5fcf-4ecd-79e6",
         "type": "selectionEntry",
-        "targetId": "6efd-34c7-2212-1474"
+        "targetId": "6efd-34c7-2212-1474",
+        "modifiers": [
+          {
+            "conditions": [
+              {
+                "type": "instanceOf",
+                "value": 1,
+                "field": "forces",
+                "scope": "force",
+                "childId": "ca00-0000-0000-000b",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ],
+            "type": "set-primary",
+            "value": "cf96-8891-3f9a-8921",
+            "field": "category"
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -10884,7 +10920,7 @@
     "name": "                         V - Furie Bianche",
     "gameSystemId": "sys-b976-0013-2f97-437b",
     "gameSystemRevision": 1,
-    "revision": 28,
+    "revision": 29,
     "authorUrl": "https://github.com/tmigliorini/horus-heresy-3rd-edition-ita",
     "authorContact": "https://github.com/tmigliorini/horus-heresy-3rd-edition-ita/issues",
     "authorName": "The4D6",

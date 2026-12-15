@@ -1902,11 +1902,6 @@
         "hidden": false
       },
       {
-        "name": "Reparto Speciale - Solo Cacciatori Elite",
-        "id": "ca00-0000-0000-0004",
-        "hidden": false
-      },
-      {
         "name": "Supporto Leggero - Solo Storm Eagle",
         "id": "ca00-0000-0000-0005",
         "hidden": false
@@ -62108,7 +62103,46 @@
                 "name": "Trasporto Pesante",
                 "hidden": false,
                 "id": "ca00-0000-0000-007a",
-                "targetId": "52d0-8b78-439e-18e5"
+                "targetId": "52d0-8b78-439e-18e5",
+                "modifiers": [
+                  {
+                    "repeats": [
+                      {
+                        "value": 1,
+                        "repeats": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "a38e-50ff-310f-f19e",
+                        "shared": true,
+                        "roundUp": false,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "value": 1,
+                        "repeats": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "3235-bd79-e9b1-60fa",
+                        "shared": true,
+                        "roundUp": false,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "value": 1,
+                        "repeats": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "5d5e-958f-e388-50b5",
+                        "shared": true,
+                        "roundUp": false,
+                        "includeChildSelections": true
+                      }
+                    ],
+                    "type": "increment",
+                    "value": 1,
+                    "field": "ca00-0000-0000-0079"
+                  }
+                ]
               },
               {
                 "constraints": [
@@ -62323,7 +62357,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "9cf7-a98b-d7c4-485d"
+                    "field": "ca00-0000-0000-008f"
                   }
                 ],
                 "constraints": [
@@ -62411,7 +62445,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "b5f6-283d-e1bc-26cf"
+                    "field": "ca00-0000-0000-0092"
                   }
                 ],
                 "constraints": [
@@ -62528,7 +62562,7 @@
                     ],
                     "type": "decrement",
                     "value": 1,
-                    "field": "d1f3-d313-de87-02c3"
+                    "field": "ca00-0000-0000-0096"
                   },
                   {
                     "conditionGroups": [
@@ -62708,7 +62742,7 @@
                   {
                     "type": "increment",
                     "value": 1,
-                    "field": "7c25-0f2e-2ee0-acbe",
+                    "field": "ca00-0000-0000-009c",
                     "conditions": [
                       {
                         "type": "equalTo",
@@ -62766,7 +62800,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "cb01-9383-62ee-5264"
+                    "field": "ca00-0000-0000-009e"
                   },
                   {
                     "conditions": [
@@ -62817,7 +62851,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "45e0-4d87-82c2-ccc7"
+                    "field": "ca00-0000-0000-00a0"
                   },
                   {
                     "conditions": [
@@ -62868,7 +62902,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "3aed-89c6-3325-c78b"
+                    "field": "ca00-0000-0000-00a2"
                   },
                   {
                     "conditions": [
@@ -62919,7 +62953,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "5c7d-4698-d50f-4280"
+                    "field": "ca00-0000-0000-00a4"
                   },
                   {
                     "conditions": [
@@ -62970,7 +63004,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "3e3b-d9b3-8737-e923"
+                    "field": "ca00-0000-0000-00a6"
                   },
                   {
                     "conditions": [
@@ -63021,7 +63055,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "206a-f2e9-9a9a-5f69"
+                    "field": "ca00-0000-0000-00a8"
                   },
                   {
                     "conditions": [
@@ -63072,7 +63106,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "1506-64a5-4995-dc3a"
+                    "field": "ca00-0000-0000-00aa"
                   },
                   {
                     "conditions": [
@@ -63123,7 +63157,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "e917-cd03-6940-ba64"
+                    "field": "ca00-0000-0000-00ac"
                   },
                   {
                     "conditions": [
@@ -63174,7 +63208,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "7540-303a-7f86-dec9"
+                    "field": "ca00-0000-0000-00ae"
                   },
                   {
                     "conditions": [
@@ -63225,7 +63259,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "82f1-90bb-2129-7599"
+                    "field": "ca00-0000-0000-00b0"
                   },
                   {
                     "conditions": [
@@ -63276,7 +63310,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "20cf-b11c-3f51-fc95"
+                    "field": "ca00-0000-0000-00b2"
                   },
                   {
                     "conditions": [
@@ -63327,7 +63361,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "2b0c-d875-db6e-8361"
+                    "field": "ca00-0000-0000-00b4"
                   },
                   {
                     "conditions": [
@@ -63378,7 +63412,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "8aa1-35c8-99cc-5929"
+                    "field": "ca00-0000-0000-00b6"
                   },
                   {
                     "conditions": [
@@ -63429,7 +63463,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "3153-7dfa-b4c9-a44c"
+                    "field": "ca00-0000-0000-00b8"
                   },
                   {
                     "conditions": [
@@ -63480,7 +63514,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "9f5d-dbe3-c8de-d452"
+                    "field": "ca00-0000-0000-00ba"
                   },
                   {
                     "conditions": [
@@ -63531,7 +63565,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "a766-191c-e25e-2f8e"
+                    "field": "ca00-0000-0000-00bc"
                   },
                   {
                     "conditions": [
@@ -63582,7 +63616,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "5faf-907d-4629-9f50"
+                    "field": "ca00-0000-0000-00be"
                   },
                   {
                     "conditions": [
@@ -63633,7 +63667,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "6a9b-0b3a-c75c-0863"
+                    "field": "ca00-0000-0000-00c0"
                   },
                   {
                     "conditions": [
@@ -63683,7 +63717,7 @@
                     ],
                     "type": "set",
                     "value": 2,
-                    "field": "c42c-54bc-c90f-68f8"
+                    "field": "ca00-0000-0000-00c2"
                   }
                 ],
                 "constraints": [
@@ -64572,7 +64606,25 @@
                 "hidden": false,
                 "id": "ca00-0000-0000-00d7",
                 "targetId": "2499-7239-685f-8465",
-                "tracked": true
+                "tracked": true,
+                "modifiers": [
+                  {
+                    "conditions": [
+                      {
+                        "type": "equalTo",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "fac3-0af2-8be3-20dc",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ],
+                    "type": "increment",
+                    "value": 1,
+                    "field": "ca00-0000-0000-00d6"
+                  }
+                ]
               },
               {
                 "constraints": [
@@ -64953,7 +65005,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "9cf7-a98b-d7c4-485d"
+                    "field": "ca00-0000-0001-0100"
                   }
                 ],
                 "constraints": [
@@ -65041,7 +65093,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "b5f6-283d-e1bc-26cf"
+                    "field": "ca00-0000-0001-0103"
                   }
                 ],
                 "constraints": [
@@ -65158,7 +65210,7 @@
                     ],
                     "type": "decrement",
                     "value": 1,
-                    "field": "d1f3-d313-de87-02c3"
+                    "field": "ca00-0000-0001-0107"
                   },
                   {
                     "conditionGroups": [
@@ -65338,7 +65390,7 @@
                   {
                     "type": "increment",
                     "value": 1,
-                    "field": "7c25-0f2e-2ee0-acbe",
+                    "field": "ca00-0000-0001-010d",
                     "conditions": [
                       {
                         "type": "equalTo",
@@ -65396,7 +65448,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "cb01-9383-62ee-5264"
+                    "field": "ca00-0000-0001-010f"
                   },
                   {
                     "conditions": [
@@ -65447,7 +65499,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "45e0-4d87-82c2-ccc7"
+                    "field": "ca00-0000-0001-0111"
                   },
                   {
                     "conditions": [
@@ -65498,7 +65550,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "3aed-89c6-3325-c78b"
+                    "field": "ca00-0000-0001-0113"
                   },
                   {
                     "conditions": [
@@ -65549,7 +65601,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "5c7d-4698-d50f-4280"
+                    "field": "ca00-0000-0001-0115"
                   },
                   {
                     "conditions": [
@@ -65600,7 +65652,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "3e3b-d9b3-8737-e923"
+                    "field": "ca00-0000-0001-0117"
                   },
                   {
                     "conditions": [
@@ -65651,7 +65703,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "206a-f2e9-9a9a-5f69"
+                    "field": "ca00-0000-0001-0119"
                   },
                   {
                     "conditions": [
@@ -65702,7 +65754,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "1506-64a5-4995-dc3a"
+                    "field": "ca00-0000-0001-011b"
                   },
                   {
                     "conditions": [
@@ -65753,7 +65805,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "e917-cd03-6940-ba64"
+                    "field": "ca00-0000-0001-011d"
                   },
                   {
                     "conditions": [
@@ -65804,7 +65856,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "7540-303a-7f86-dec9"
+                    "field": "ca00-0000-0001-011f"
                   },
                   {
                     "conditions": [
@@ -65855,7 +65907,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "82f1-90bb-2129-7599"
+                    "field": "ca00-0000-0001-0121"
                   },
                   {
                     "conditions": [
@@ -65906,7 +65958,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "20cf-b11c-3f51-fc95"
+                    "field": "ca00-0000-0001-0123"
                   },
                   {
                     "conditions": [
@@ -65957,7 +66009,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "2b0c-d875-db6e-8361"
+                    "field": "ca00-0000-0001-0125"
                   },
                   {
                     "conditions": [
@@ -66008,7 +66060,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "8aa1-35c8-99cc-5929"
+                    "field": "ca00-0000-0001-0127"
                   },
                   {
                     "conditions": [
@@ -66059,7 +66111,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "3153-7dfa-b4c9-a44c"
+                    "field": "ca00-0000-0001-0129"
                   },
                   {
                     "conditions": [
@@ -66110,7 +66162,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "9f5d-dbe3-c8de-d452"
+                    "field": "ca00-0000-0001-012b"
                   },
                   {
                     "conditions": [
@@ -66161,7 +66213,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "a766-191c-e25e-2f8e"
+                    "field": "ca00-0000-0001-012d"
                   },
                   {
                     "conditions": [
@@ -66212,7 +66264,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "5faf-907d-4629-9f50"
+                    "field": "ca00-0000-0001-012f"
                   },
                   {
                     "conditions": [
@@ -66263,7 +66315,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "6a9b-0b3a-c75c-0863"
+                    "field": "ca00-0000-0001-0131"
                   },
                   {
                     "conditions": [
@@ -66313,7 +66365,7 @@
                     ],
                     "type": "set",
                     "value": 2,
-                    "field": "c42c-54bc-c90f-68f8"
+                    "field": "ca00-0000-0001-0133"
                   }
                 ],
                 "constraints": [
@@ -67583,7 +67635,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "9cf7-a98b-d7c4-485d"
+                    "field": "ca00-0000-0001-0171"
                   }
                 ],
                 "constraints": [
@@ -67671,7 +67723,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "b5f6-283d-e1bc-26cf"
+                    "field": "ca00-0000-0001-0174"
                   }
                 ],
                 "constraints": [
@@ -67788,7 +67840,7 @@
                     ],
                     "type": "decrement",
                     "value": 1,
-                    "field": "d1f3-d313-de87-02c3"
+                    "field": "ca00-0000-0001-0178"
                   },
                   {
                     "conditionGroups": [
@@ -67968,7 +68020,7 @@
                   {
                     "type": "increment",
                     "value": 1,
-                    "field": "7c25-0f2e-2ee0-acbe",
+                    "field": "ca00-0000-0001-017e",
                     "conditions": [
                       {
                         "type": "equalTo",
@@ -68026,7 +68078,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "cb01-9383-62ee-5264"
+                    "field": "ca00-0000-0001-0180"
                   },
                   {
                     "conditions": [
@@ -68077,7 +68129,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "45e0-4d87-82c2-ccc7"
+                    "field": "ca00-0000-0001-0182"
                   },
                   {
                     "conditions": [
@@ -68128,7 +68180,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "3aed-89c6-3325-c78b"
+                    "field": "ca00-0000-0001-0184"
                   },
                   {
                     "conditions": [
@@ -68179,7 +68231,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "5c7d-4698-d50f-4280"
+                    "field": "ca00-0000-0001-0186"
                   },
                   {
                     "conditions": [
@@ -68230,7 +68282,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "3e3b-d9b3-8737-e923"
+                    "field": "ca00-0000-0001-0188"
                   },
                   {
                     "conditions": [
@@ -68281,7 +68333,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "206a-f2e9-9a9a-5f69"
+                    "field": "ca00-0000-0001-018a"
                   },
                   {
                     "conditions": [
@@ -68332,7 +68384,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "1506-64a5-4995-dc3a"
+                    "field": "ca00-0000-0001-018c"
                   },
                   {
                     "conditions": [
@@ -68383,7 +68435,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "e917-cd03-6940-ba64"
+                    "field": "ca00-0000-0001-018e"
                   },
                   {
                     "conditions": [
@@ -68434,7 +68486,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "7540-303a-7f86-dec9"
+                    "field": "ca00-0000-0001-0190"
                   },
                   {
                     "conditions": [
@@ -68485,7 +68537,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "82f1-90bb-2129-7599"
+                    "field": "ca00-0000-0001-0192"
                   },
                   {
                     "conditions": [
@@ -68536,7 +68588,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "20cf-b11c-3f51-fc95"
+                    "field": "ca00-0000-0001-0194"
                   },
                   {
                     "conditions": [
@@ -68587,7 +68639,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "2b0c-d875-db6e-8361"
+                    "field": "ca00-0000-0001-0196"
                   },
                   {
                     "conditions": [
@@ -68638,7 +68690,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "8aa1-35c8-99cc-5929"
+                    "field": "ca00-0000-0001-0198"
                   },
                   {
                     "conditions": [
@@ -68689,7 +68741,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "3153-7dfa-b4c9-a44c"
+                    "field": "ca00-0000-0001-019a"
                   },
                   {
                     "conditions": [
@@ -68740,7 +68792,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "9f5d-dbe3-c8de-d452"
+                    "field": "ca00-0000-0001-019c"
                   },
                   {
                     "conditions": [
@@ -68791,7 +68843,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "a766-191c-e25e-2f8e"
+                    "field": "ca00-0000-0001-019e"
                   },
                   {
                     "conditions": [
@@ -68842,7 +68894,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "5faf-907d-4629-9f50"
+                    "field": "ca00-0000-0001-01a0"
                   },
                   {
                     "conditions": [
@@ -68893,7 +68945,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "6a9b-0b3a-c75c-0863"
+                    "field": "ca00-0000-0001-01a2"
                   },
                   {
                     "conditions": [
@@ -68943,7 +68995,7 @@
                     ],
                     "type": "set",
                     "value": 2,
-                    "field": "c42c-54bc-c90f-68f8"
+                    "field": "ca00-0000-0001-01a4"
                   }
                 ],
                 "constraints": [
@@ -70217,7 +70269,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "9cf7-a98b-d7c4-485d"
+                    "field": "ca00-0000-0001-01e2"
                   }
                 ],
                 "constraints": [
@@ -70305,7 +70357,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "b5f6-283d-e1bc-26cf"
+                    "field": "ca00-0000-0001-01e5"
                   }
                 ],
                 "constraints": [
@@ -70422,7 +70474,7 @@
                     ],
                     "type": "decrement",
                     "value": 1,
-                    "field": "d1f3-d313-de87-02c3"
+                    "field": "ca00-0000-0001-01e9"
                   },
                   {
                     "conditionGroups": [
@@ -70602,7 +70654,7 @@
                   {
                     "type": "increment",
                     "value": 1,
-                    "field": "7c25-0f2e-2ee0-acbe",
+                    "field": "ca00-0000-0001-01ef",
                     "conditions": [
                       {
                         "type": "equalTo",
@@ -70660,7 +70712,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "cb01-9383-62ee-5264"
+                    "field": "ca00-0000-0001-01f1"
                   },
                   {
                     "conditions": [
@@ -70711,7 +70763,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "45e0-4d87-82c2-ccc7"
+                    "field": "ca00-0000-0001-01f3"
                   },
                   {
                     "conditions": [
@@ -70762,7 +70814,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "3aed-89c6-3325-c78b"
+                    "field": "ca00-0000-0001-01f5"
                   },
                   {
                     "conditions": [
@@ -70813,7 +70865,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "5c7d-4698-d50f-4280"
+                    "field": "ca00-0000-0001-01f7"
                   },
                   {
                     "conditions": [
@@ -70864,7 +70916,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "3e3b-d9b3-8737-e923"
+                    "field": "ca00-0000-0001-01f9"
                   },
                   {
                     "conditions": [
@@ -70915,7 +70967,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "206a-f2e9-9a9a-5f69"
+                    "field": "ca00-0000-0001-01fb"
                   },
                   {
                     "conditions": [
@@ -70966,7 +71018,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "1506-64a5-4995-dc3a"
+                    "field": "ca00-0000-0001-01fd"
                   },
                   {
                     "conditions": [
@@ -71017,7 +71069,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "e917-cd03-6940-ba64"
+                    "field": "ca00-0000-0001-01ff"
                   },
                   {
                     "conditions": [
@@ -71068,7 +71120,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "7540-303a-7f86-dec9"
+                    "field": "ca00-0000-0002-0201"
                   },
                   {
                     "conditions": [
@@ -71119,7 +71171,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "82f1-90bb-2129-7599"
+                    "field": "ca00-0000-0002-0203"
                   },
                   {
                     "conditions": [
@@ -71170,7 +71222,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "20cf-b11c-3f51-fc95"
+                    "field": "ca00-0000-0002-0205"
                   },
                   {
                     "conditions": [
@@ -71221,7 +71273,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "2b0c-d875-db6e-8361"
+                    "field": "ca00-0000-0002-0207"
                   },
                   {
                     "conditions": [
@@ -71272,7 +71324,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "8aa1-35c8-99cc-5929"
+                    "field": "ca00-0000-0002-0209"
                   },
                   {
                     "conditions": [
@@ -71323,7 +71375,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "3153-7dfa-b4c9-a44c"
+                    "field": "ca00-0000-0002-020b"
                   },
                   {
                     "conditions": [
@@ -71374,7 +71426,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "9f5d-dbe3-c8de-d452"
+                    "field": "ca00-0000-0002-020d"
                   },
                   {
                     "conditions": [
@@ -71425,7 +71477,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "a766-191c-e25e-2f8e"
+                    "field": "ca00-0000-0002-020f"
                   },
                   {
                     "conditions": [
@@ -71476,7 +71528,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "5faf-907d-4629-9f50"
+                    "field": "ca00-0000-0002-0211"
                   },
                   {
                     "conditions": [
@@ -71527,7 +71579,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "6a9b-0b3a-c75c-0863"
+                    "field": "ca00-0000-0002-0213"
                   },
                   {
                     "conditions": [
@@ -71577,7 +71629,7 @@
                     ],
                     "type": "set",
                     "value": 2,
-                    "field": "c42c-54bc-c90f-68f8"
+                    "field": "ca00-0000-0002-0215"
                   }
                 ],
                 "constraints": [
@@ -72845,7 +72897,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "9cf7-a98b-d7c4-485d"
+                    "field": "ca00-0000-0002-0253"
                   }
                 ],
                 "constraints": [
@@ -72933,7 +72985,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "b5f6-283d-e1bc-26cf"
+                    "field": "ca00-0000-0002-0256"
                   }
                 ],
                 "constraints": [
@@ -73050,7 +73102,7 @@
                     ],
                     "type": "decrement",
                     "value": 1,
-                    "field": "d1f3-d313-de87-02c3"
+                    "field": "ca00-0000-0002-025a"
                   },
                   {
                     "conditionGroups": [
@@ -73230,7 +73282,7 @@
                   {
                     "type": "increment",
                     "value": 1,
-                    "field": "7c25-0f2e-2ee0-acbe",
+                    "field": "ca00-0000-0002-0260",
                     "conditions": [
                       {
                         "type": "equalTo",
@@ -73288,7 +73340,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "cb01-9383-62ee-5264"
+                    "field": "ca00-0000-0002-0262"
                   },
                   {
                     "conditions": [
@@ -73339,7 +73391,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "45e0-4d87-82c2-ccc7"
+                    "field": "ca00-0000-0002-0264"
                   },
                   {
                     "conditions": [
@@ -73390,7 +73442,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "3aed-89c6-3325-c78b"
+                    "field": "ca00-0000-0002-0266"
                   },
                   {
                     "conditions": [
@@ -73441,7 +73493,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "5c7d-4698-d50f-4280"
+                    "field": "ca00-0000-0002-0268"
                   },
                   {
                     "conditions": [
@@ -73492,7 +73544,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "3e3b-d9b3-8737-e923"
+                    "field": "ca00-0000-0002-026a"
                   },
                   {
                     "conditions": [
@@ -73543,7 +73595,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "206a-f2e9-9a9a-5f69"
+                    "field": "ca00-0000-0002-026c"
                   },
                   {
                     "conditions": [
@@ -73594,7 +73646,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "1506-64a5-4995-dc3a"
+                    "field": "ca00-0000-0002-026e"
                   },
                   {
                     "conditions": [
@@ -73645,7 +73697,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "e917-cd03-6940-ba64"
+                    "field": "ca00-0000-0002-0270"
                   },
                   {
                     "conditions": [
@@ -73696,7 +73748,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "7540-303a-7f86-dec9"
+                    "field": "ca00-0000-0002-0272"
                   },
                   {
                     "conditions": [
@@ -73747,7 +73799,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "82f1-90bb-2129-7599"
+                    "field": "ca00-0000-0002-0274"
                   },
                   {
                     "conditions": [
@@ -73798,7 +73850,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "20cf-b11c-3f51-fc95"
+                    "field": "ca00-0000-0002-0276"
                   },
                   {
                     "conditions": [
@@ -73849,7 +73901,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "2b0c-d875-db6e-8361"
+                    "field": "ca00-0000-0002-0278"
                   },
                   {
                     "conditions": [
@@ -73900,7 +73952,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "8aa1-35c8-99cc-5929"
+                    "field": "ca00-0000-0002-027a"
                   },
                   {
                     "conditions": [
@@ -73951,7 +74003,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "3153-7dfa-b4c9-a44c"
+                    "field": "ca00-0000-0002-027c"
                   },
                   {
                     "conditions": [
@@ -74002,7 +74054,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "9f5d-dbe3-c8de-d452"
+                    "field": "ca00-0000-0002-027e"
                   },
                   {
                     "conditions": [
@@ -74053,7 +74105,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "a766-191c-e25e-2f8e"
+                    "field": "ca00-0000-0002-0280"
                   },
                   {
                     "conditions": [
@@ -74104,7 +74156,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "5faf-907d-4629-9f50"
+                    "field": "ca00-0000-0002-0282"
                   },
                   {
                     "conditions": [
@@ -74155,7 +74207,7 @@
                     ],
                     "type": "increment",
                     "value": 1,
-                    "field": "6a9b-0b3a-c75c-0863"
+                    "field": "ca00-0000-0002-0284"
                   },
                   {
                     "conditions": [
@@ -74205,7 +74257,7 @@
                     ],
                     "type": "set",
                     "value": 2,
-                    "field": "c42c-54bc-c90f-68f8"
+                    "field": "ca00-0000-0002-0286"
                   }
                 ],
                 "constraints": [
@@ -74951,13 +75003,82 @@
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
-                    "id": "ca00-0000-0002-028b"
+                    "id": "ca00-0003-0002-0002",
+                    "includeChildSelections": true
                   }
                 ],
-                "name": "Reparto Speciale - Solo Cacciatori Elite",
+                "modifiers": [
+                  {
+                    "conditions": [
+                      {
+                        "type": "equalTo",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "d81c-494b-0302-5844",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ],
+                    "type": "increment",
+                    "value": 1,
+                    "field": "ca00-0003-0002-0002"
+                  },
+                  {
+                    "conditions": [
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "forces",
+                        "scope": "primary-catalogue",
+                        "childId": "c195-9a6a-a56b-4634",
+                        "shared": true
+                      },
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "roster",
+                        "childId": "122b-0eda-4e29-401e",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "includeChildForces": true
+                      }
+                    ],
+                    "type": "set",
+                    "value": 0,
+                    "field": "ca00-0003-0002-0002"
+                  },
+                  {
+                    "conditions": [
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "roster",
+                        "childId": "122b-0eda-4e29-401e",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "includeChildForces": true
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "forces",
+                        "scope": "primary-catalogue",
+                        "childId": "c195-9a6a-a56b-4634",
+                        "shared": true
+                      }
+                    ],
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden"
+                  }
+                ],
+                "name": "Reparti Speciali - Solo Cacciatori Elite",
                 "hidden": false,
-                "id": "ca00-0000-0002-028c",
-                "targetId": "ca00-0000-0000-0004",
+                "id": "ca00-0003-0001-0001",
+                "targetId": "6ab9-f648-a6de-e2e8",
                 "tracked": true
               },
               {
@@ -74968,26 +75089,694 @@
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
-                    "id": "ca00-0000-0002-028d"
+                    "id": "ca00-0003-0004-0004",
+                    "includeChildSelections": true
                   }
                 ],
-                "name": "Supporto Leggero - Solo Storm Eagle",
+                "modifiers": [
+                  {
+                    "conditions": [
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "roster",
+                        "childId": "610d-c9b0-ccb0-cba9",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "includeChildForces": true
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "forces",
+                        "scope": "primary-catalogue",
+                        "childId": "c195-9a6a-a56b-4634",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ],
+                    "type": "set",
+                    "value": 6,
+                    "field": "ca00-0003-0004-0004"
+                  }
+                ],
+                "name": "Reparto Speciale (Primario)",
                 "hidden": false,
-                "id": "ca00-0000-0002-028e",
-                "targetId": "ca00-0000-0000-0005",
+                "id": "ca00-0003-0003-0003",
+                "targetId": "276f-7a07-a56c-affd",
                 "tracked": true
+              },
+              {
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 0,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "ca00-0003-0006-0006",
+                    "includeChildSelections": true
+                  }
+                ],
+                "name": "Seguito (Primario)",
+                "hidden": false,
+                "id": "ca00-0003-0005-0005",
+                "targetId": "c66b-ef39-b20f-725b"
+              },
+              {
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 0,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "ca00-0003-000a-000a",
+                    "includeChildSelections": true
+                  }
+                ],
+                "name": "Macchina da Guerra (Primario)",
+                "hidden": false,
+                "id": "ca00-0003-0009-0009",
+                "targetId": "9699-67c9-2c0b-e64b"
+              },
+              {
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 0,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "ca00-0003-000c-000c",
+                    "includeChildSelections": true
+                  }
+                ],
+                "name": "Truppe (Primario)",
+                "hidden": false,
+                "id": "ca00-0003-000b-000b",
+                "targetId": "c3f9-a7f3-984b-3fda"
+              },
+              {
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 0,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "ca00-0003-000e-000e",
+                    "includeChildSelections": true
+                  }
+                ],
+                "name": "Trasporto (Primario)",
+                "hidden": false,
+                "id": "ca00-0003-000d-000d",
+                "targetId": "fc27-1a48-84ae-aa7b"
+              },
+              {
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 0,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "ca00-0003-0010-0010",
+                    "includeChildSelections": true
+                  }
+                ],
+                "name": "Assalto Pesante (Primario)",
+                "hidden": false,
+                "id": "ca00-0003-000f-000f",
+                "targetId": "1e95-35f0-1353-ffa1"
+              },
+              {
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 0,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "ca00-0003-0012-0012",
+                    "includeChildSelections": true
+                  }
+                ],
+                "name": "Trasporto Pesante (Primario)",
+                "hidden": false,
+                "id": "ca00-0003-0011-0011",
+                "targetId": "abff-3686-c39a-9a24"
+              },
+              {
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 0,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "ca00-0003-0014-0014",
+                    "includeChildSelections": true
+                  }
+                ],
+                "name": "Corazzato (Primario)",
+                "hidden": false,
+                "id": "ca00-0003-0013-0013",
+                "targetId": "4460-7bc1-4d80-aecb"
+              },
+              {
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 0,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "ca00-0003-0016-0016",
+                    "includeChildSelections": true
+                  }
+                ],
+                "name": "Ricognizione (Primario)",
+                "hidden": false,
+                "id": "ca00-0003-0015-0015",
+                "targetId": "6348-ecd0-714d-042a"
+              },
+              {
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 0,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "ca00-0003-0018-0018",
+                    "includeChildSelections": true
+                  }
+                ],
+                "name": "Supporto Leggero (Primario)",
+                "hidden": false,
+                "id": "ca00-0003-0017-0017",
+                "targetId": "c291-144b-3da6-37ed"
               },
               {
                 "name": "Operativo di Clade",
                 "hidden": false,
-                "id": "ca00-0000-0002-0290",
+                "id": "ca00-0003-0019-0019",
                 "targetId": "335a-5a90-3b7c-c034"
               },
               {
                 "name": "Operativo del Culto",
                 "hidden": false,
-                "id": "ca00-0000-0002-0291",
+                "id": "ca00-0003-001a-001a",
                 "targetId": "4f71-897f-8ae1-303b"
+              },
+              {
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 0,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "ca00-0003-001c-001c"
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "conditions": [
+                      {
+                        "type": "equalTo",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "e788-1cee-dabe-1e19",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ],
+                    "type": "increment",
+                    "value": 1,
+                    "field": "ca00-0003-001c-001c"
+                  },
+                  {
+                    "conditions": [
+                      {
+                        "type": "equalTo",
+                        "value": 0,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "e788-1cee-dabe-1e19",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ],
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden"
+                  }
+                ],
+                "name": "Seguito",
+                "hidden": false,
+                "id": "ca00-0003-001b-001b",
+                "targetId": "a38e-50ff-310f-f19e"
+              },
+              {
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 0,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "ca00-0003-001e-001e"
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "conditions": [
+                      {
+                        "type": "equalTo",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "5da8-2289-4e20-649f",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ],
+                    "type": "increment",
+                    "value": 1,
+                    "field": "ca00-0003-001e-001e"
+                  },
+                  {
+                    "conditions": [
+                      {
+                        "type": "equalTo",
+                        "value": 0,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "5da8-2289-4e20-649f",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ],
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden"
+                  }
+                ],
+                "name": "Assalto Pesante",
+                "hidden": false,
+                "id": "ca00-0003-001d-001d",
+                "targetId": "3235-bd79-e9b1-60fa"
+              },
+              {
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 0,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "ca00-0003-0020-0020"
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "conditions": [
+                      {
+                        "type": "equalTo",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "ad55-0e60-66fe-a7a9",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ],
+                    "type": "increment",
+                    "value": 1,
+                    "field": "ca00-0003-0020-0020"
+                  },
+                  {
+                    "conditions": [
+                      {
+                        "type": "equalTo",
+                        "value": 0,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "ad55-0e60-66fe-a7a9",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ],
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden"
+                  }
+                ],
+                "name": "Trasporto Pesante",
+                "hidden": false,
+                "id": "ca00-0003-001f-001f",
+                "targetId": "52d0-8b78-439e-18e5"
+              },
+              {
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 0,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "ca00-0003-0022-0022"
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "conditions": [
+                      {
+                        "type": "equalTo",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "d5b0-22dc-909e-415e",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ],
+                    "type": "increment",
+                    "value": 1,
+                    "field": "ca00-0003-0022-0022"
+                  },
+                  {
+                    "conditions": [
+                      {
+                        "type": "equalTo",
+                        "value": 0,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "d5b0-22dc-909e-415e",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ],
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden"
+                  }
+                ],
+                "name": "Corazzato",
+                "hidden": false,
+                "id": "ca00-0003-0021-0021",
+                "targetId": "643a-1012-bd51-6537"
+              },
+              {
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 0,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "ca00-0003-0024-0024"
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "conditions": [
+                      {
+                        "type": "equalTo",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "a166-27df-d75c-bdb0",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ],
+                    "type": "increment",
+                    "value": 1,
+                    "field": "ca00-0003-0024-0024"
+                  },
+                  {
+                    "conditions": [
+                      {
+                        "type": "equalTo",
+                        "value": 0,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "a166-27df-d75c-bdb0",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ],
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden"
+                  }
+                ],
+                "name": "Ricognizione",
+                "hidden": false,
+                "id": "ca00-0003-0023-0023",
+                "targetId": "2b65-a3f2-620a-dc58"
+              },
+              {
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 0,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "ca00-0003-0026-0026"
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "conditions": [
+                      {
+                        "type": "equalTo",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "fac3-0af2-8be3-20dc",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ],
+                    "type": "increment",
+                    "value": 1,
+                    "field": "ca00-0003-0026-0026"
+                  },
+                  {
+                    "conditions": [
+                      {
+                        "type": "equalTo",
+                        "value": 0,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "fac3-0af2-8be3-20dc",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ],
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden"
+                  }
+                ],
+                "name": "Macchina da Guerra",
+                "hidden": false,
+                "id": "ca00-0003-0025-0025",
+                "targetId": "2499-7239-685f-8465"
+              },
+              {
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 0,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "ca00-0003-0028-0028"
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "conditions": [
+                      {
+                        "type": "equalTo",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "9e8c-63b6-a15a-cd4f",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ],
+                    "type": "increment",
+                    "value": 1,
+                    "field": "ca00-0003-0028-0028"
+                  },
+                  {
+                    "conditions": [
+                      {
+                        "type": "equalTo",
+                        "value": 0,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "9e8c-63b6-a15a-cd4f",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ],
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden"
+                  }
+                ],
+                "name": "Truppe",
+                "hidden": false,
+                "id": "ca00-0003-0027-0027",
+                "targetId": "88e6-d373-4152-0dd8"
+              },
+              {
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 0,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "ca00-0003-002a-002a"
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "conditions": [
+                      {
+                        "type": "equalTo",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "861f-723a-938e-bc2c",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ],
+                    "type": "increment",
+                    "value": 1,
+                    "field": "ca00-0003-002a-002a"
+                  },
+                  {
+                    "conditions": [
+                      {
+                        "type": "equalTo",
+                        "value": 0,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "861f-723a-938e-bc2c",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ],
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden"
+                  }
+                ],
+                "name": "Trasporto",
+                "hidden": false,
+                "id": "ca00-0003-0029-0029",
+                "targetId": "d162-4711-5d60-0a48"
+              },
+              {
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "ca00-0003-002c-002c",
+                    "includeChildSelections": true
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "conditions": [
+                      {
+                        "type": "equalTo",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "cf0d-0aff-8242-f25a",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ],
+                    "type": "increment",
+                    "value": 1,
+                    "field": "ca00-0003-002c-002c"
+                  },
+                  {
+                    "conditions": [
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "forces",
+                        "scope": "primary-catalogue",
+                        "childId": "c195-9a6a-a56b-4634",
+                        "shared": true
+                      },
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "roster",
+                        "childId": "122b-0eda-4e29-401e",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "includeChildForces": true
+                      }
+                    ],
+                    "type": "set",
+                    "value": 0,
+                    "field": "ca00-0003-002c-002c"
+                  },
+                  {
+                    "conditions": [
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "roster",
+                        "childId": "122b-0eda-4e29-401e",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "includeChildForces": true
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "forces",
+                        "scope": "primary-catalogue",
+                        "childId": "c195-9a6a-a56b-4634",
+                        "shared": true
+                      }
+                    ],
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden"
+                  }
+                ],
+                "name": "Supporto Leggero - Solo Storm Eagle",
+                "hidden": false,
+                "id": "ca00-0003-002b-002b",
+                "targetId": "ca00-0000-0000-0005",
+                "tracked": true
               }
             ],
             "comment": "Legions",
@@ -75558,7 +76347,7 @@
                   {
                     "name": "Composizione del Distaccamento",
                     "typeId": "ec3f-877b-f887-18b2",
-                    "$text": "1 Riquadro Primario Reparti Speciali; 1 Riquadro Reparti Speciali\n1 Riquadro Supporto Leggero\nRichiede un Cacciatore Mortis\nI Riquadri Reparti Speciali devono essere Unità Cacciatori Elite\nI Riquadri Supporto Leggero devono essere Unità di Storm Eagle"
+                    "$text": "È possibile includere un'istanza di questo Distaccamento Ausiliario all'Armata quando un'Unità di Cacciatore Mortis viene selezionato per riempire un Riquadro Comando.\n• 1 Riquadro Reparti Speciali (Primario);\n• 1 Riquadro Reparti Speciali;\n• 1 Riquadro Supporto Leggero.\nI Riquadri Reparti Speciali in questo Distaccamento possono essere utilizzati solo per selezionare Unità di Cacciatori Elite.\nI Riquadri Supporto Leggero in questo Distaccamento possono essere utilizzati solo per selezionare Unità di Storm Eagle."
                   }
                 ]
               }
@@ -80501,6 +81290,13 @@
             "hidden": false,
             "targetId": "dd35-dc84-98ac-237d",
             "type": "forceEntry"
+          },
+          {
+            "hidden": true,
+            "type": "forceEntry",
+            "targetId": "ca00-0000-0000-000e",
+            "name": "Ausiliario - Battuta dei Cacciatori",
+            "id": "ca00-0003-002d-002d"
           }
         ],
         "categoryLinks": [
@@ -97893,6 +98689,13 @@
             "hidden": false,
             "targetId": "74f4-a9d0-a2be-b4bd",
             "type": "forceEntry"
+          },
+          {
+            "hidden": true,
+            "type": "forceEntry",
+            "targetId": "ca00-0000-0000-000e",
+            "name": "Ausiliario - Battuta dei Cacciatori",
+            "id": "ca00-0003-002e-002e"
           }
         ],
         "modifiers": [
@@ -100280,6 +101083,22 @@
                             "includeChildForces": true
                           }
                         ]
+                      },
+                      {
+                        "conditions": [
+                          {
+                            "type": "instanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "ca00-0000-0000-000a",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ],
+                        "type": "set",
+                        "value": true,
+                        "field": "hidden"
                       }
                     ]
                   },
@@ -100328,6 +101147,22 @@
                             "includeChildForces": true
                           }
                         ]
+                      },
+                      {
+                        "conditions": [
+                          {
+                            "type": "instanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "ca00-0000-0000-000a",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ],
+                        "type": "set",
+                        "value": true,
+                        "field": "hidden"
                       }
                     ]
                   },
@@ -100376,6 +101211,22 @@
                             "includeChildForces": true
                           }
                         ]
+                      },
+                      {
+                        "conditions": [
+                          {
+                            "type": "instanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "ca00-0000-0000-000a",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ],
+                        "type": "set",
+                        "value": true,
+                        "field": "hidden"
                       }
                     ]
                   },
@@ -100424,6 +101275,22 @@
                             "includeChildForces": true
                           }
                         ]
+                      },
+                      {
+                        "conditions": [
+                          {
+                            "type": "instanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "ca00-0000-0000-000a",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ],
+                        "type": "set",
+                        "value": true,
+                        "field": "hidden"
                       }
                     ]
                   },
@@ -100472,6 +101339,22 @@
                             "includeChildForces": true
                           }
                         ]
+                      },
+                      {
+                        "conditions": [
+                          {
+                            "type": "instanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "ca00-0000-0000-000a",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ],
+                        "type": "set",
+                        "value": true,
+                        "field": "hidden"
                       }
                     ]
                   },
@@ -100520,6 +101403,22 @@
                             "includeChildForces": true
                           }
                         ]
+                      },
+                      {
+                        "conditions": [
+                          {
+                            "type": "instanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "ca00-0000-0000-000a",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ],
+                        "type": "set",
+                        "value": true,
+                        "field": "hidden"
                       }
                     ]
                   },
@@ -100562,6 +101461,22 @@
                         "type": "set",
                         "value": 0,
                         "field": "f0ac-3456-a58b-a20e"
+                      },
+                      {
+                        "conditions": [
+                          {
+                            "type": "instanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "ca00-0000-0000-000a",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ],
+                        "type": "set",
+                        "value": true,
+                        "field": "hidden"
                       }
                     ],
                     "type": "upgrade",
@@ -100664,6 +101579,22 @@
                             "includeChildForces": true
                           }
                         ]
+                      },
+                      {
+                        "conditions": [
+                          {
+                            "type": "instanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "ca00-0000-0000-000a",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ],
+                        "type": "set",
+                        "value": true,
+                        "field": "hidden"
                       }
                     ]
                   },
@@ -100712,6 +101643,22 @@
                             "includeChildForces": true
                           }
                         ]
+                      },
+                      {
+                        "conditions": [
+                          {
+                            "type": "instanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "ca00-0000-0000-000a",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ],
+                        "type": "set",
+                        "value": true,
+                        "field": "hidden"
                       }
                     ]
                   },
@@ -100760,6 +101707,22 @@
                             "includeChildForces": true
                           }
                         ]
+                      },
+                      {
+                        "conditions": [
+                          {
+                            "type": "instanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "ca00-0000-0000-000a",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ],
+                        "type": "set",
+                        "value": true,
+                        "field": "hidden"
                       }
                     ]
                   }
@@ -100903,6 +101866,54 @@
                       }
                     ],
                     "type": "or"
+                  }
+                ],
+                "type": "set",
+                "value": true,
+                "field": "hidden"
+              },
+              {
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "ca00-0000-0000-0009",
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "ca00-0000-0000-000b",
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "ca00-0000-0000-000c",
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "ca00-0000-0000-000d",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
                   }
                 ],
                 "type": "set",
@@ -102679,7 +103690,7 @@
     "id": "sys-b976-0013-2f97-437b",
     "name": "Horus Heresy 3ª Edizione ITA",
     "battleScribeVersion": 2.03,
-    "revision": 72,
+    "revision": 74,
     "type": "gameSystem",
     "authorName": "The4D6",
     "authorContact": "https://github.com/tmigliorini/horus-heresy-3rd-edition-ita/issues",
