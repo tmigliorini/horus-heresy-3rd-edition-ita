@@ -55896,6 +55896,801 @@
           {
             "name": "Point(s)",
             "typeId": "9893-c379-920b-8982",
+            "value": 90
+          },
+          {
+            "name": "Asset Point(s)",
+            "typeId": "57e3-1031-7d4d-5ae3",
+            "value": 0
+          },
+          {
+            "name": "Reaction Point(s)",
+            "typeId": "c9ba-097e-c47f-ecc2",
+            "value": 0
+          }
+        ],
+        "categoryLinks": [
+          {
+            "targetId": "ca00-0000-0000-0006",
+            "id": "ca00-0000-0000-0043",
+            "primary": false,
+            "name": "Cacciatore Mortis"
+          }
+        ],
+        "selectionEntries": [
+          {
+            "constraints": [
+              {
+                "type": "min",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "ca00-0000-0000-0029",
+                "includeChildSelections": false
+              },
+              {
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "ca00-0000-0000-002a",
+                "includeChildSelections": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Cacciatore Mortis",
+                "typeId": "a76f-8e23-8c3e-166d",
+                "typeName": "Profilo",
+                "hidden": false,
+                "id": "ca00-0000-0000-002b",
+                "characteristics": [
+                  {
+                    "name": "Tipo",
+                    "typeId": "50fc-9241-d4a2-045b",
+                    "$text": "Fanteria (Schermagliatore, Specialista)"
+                  },
+                  {
+                    "name": "M",
+                    "typeId": "a106-a779-d272-5e93",
+                    "$text": "7"
+                  },
+                  {
+                    "name": "AC",
+                    "typeId": "253c-d694-4695-c89e",
+                    "$text": "5"
+                  },
+                  {
+                    "name": "AB",
+                    "typeId": "0cd5-b269-e3bc-028b",
+                    "$text": "6"
+                  },
+                  {
+                    "name": "Fo",
+                    "typeId": "498f-dce1-59fd-d8d7",
+                    "$text": "4"
+                  },
+                  {
+                    "name": "Re",
+                    "typeId": "3120-8275-e537-ecd2",
+                    "$text": "4"
+                  },
+                  {
+                    "name": "Fe",
+                    "typeId": "f5cc-79a3-d302-cc1d",
+                    "$text": "3"
+                  },
+                  {
+                    "name": "I",
+                    "typeId": "af9d-7db8-dc95-71c1",
+                    "$text": "5"
+                  },
+                  {
+                    "name": "A",
+                    "typeId": "024e-bdb1-7982-25a0",
+                    "$text": "3"
+                  },
+                  {
+                    "name": "Di",
+                    "typeId": "02ad-ebe6-86e7-9fd6",
+                    "$text": "8"
+                  },
+                  {
+                    "name": "Co",
+                    "typeId": "9cd1-0e7c-2cd6-5f2f",
+                    "$text": "8"
+                  },
+                  {
+                    "name": "Fv",
+                    "typeId": "f714-1726-37d3-44df",
+                    "$text": "8"
+                  },
+                  {
+                    "name": "In",
+                    "typeId": "29c5-925d-5b1d-1e77",
+                    "$text": "8"
+                  },
+                  {
+                    "name": "TA",
+                    "typeId": "03bd-4ecb-351d-143b",
+                    "$text": "2+"
+                  },
+                  {
+                    "name": "TI",
+                    "typeId": "a951-a772-7ce0-0b64",
+                    "$text": "5+"
+                  }
+                ]
+              }
+            ],
+            "entryLinks": [
+              {
+                "constraints": [
+                  {
+                    "type": "min",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "9423-60d4-0b45-5912",
+                    "includeChildSelections": false
+                  },
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "8b44-d845-5f3d-3c2f",
+                    "includeChildSelections": false
+                  }
+                ],
+                "import": true,
+                "name": "Granate a frammentazione",
+                "hidden": false,
+                "id": "a747-690d-d286-11f2",
+                "type": "selectionEntry",
+                "targetId": "60e4-ca33-2e68-9afc",
+                "sortIndex": 4
+              },
+              {
+                "constraints": [
+                  {
+                    "type": "min",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "ea1c-40c7-dc2d-e5fc",
+                    "includeChildSelections": false
+                  },
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "c059-4cc9-7c82-c53e",
+                    "includeChildSelections": false
+                  }
+                ],
+                "import": true,
+                "name": "Granate perforanti",
+                "hidden": false,
+                "id": "4684-fa11-0709-afcc",
+                "type": "selectionEntry",
+                "targetId": "fa20-82bc-c7de-9e97",
+                "sortIndex": 4
+              },
+              {
+                "constraints": [
+                  {
+                    "type": "min",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "52cd-be63-1c25-c9fe",
+                    "includeChildSelections": false,
+                    "automatic": true
+                  },
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "a991-e08d-4a94-f1b1",
+                    "includeChildSelections": false,
+                    "automatic": true
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "conditionGroups": [
+                      {
+                        "conditions": [
+                          {
+                            "type": "instanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "2496-21e2-1870-e9b8",
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "type": "instanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "21c0-18db-03dd-ae07",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ],
+                        "conditionGroups": [
+                          {
+                            "conditions": [
+                              {
+                                "type": "atLeast",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "roster",
+                                "childId": "4d86-d6e9-8bca-0ad5",
+                                "shared": true,
+                                "includeChildSelections": true,
+                                "includeChildForces": true
+                              },
+                              {
+                                "type": "instanceOf",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "force",
+                                "childId": "c195-9a6a-a56b-4634",
+                                "shared": true,
+                                "includeChildSelections": true
+                              }
+                            ],
+                            "type": "and"
+                          }
+                        ],
+                        "type": "or"
+                      }
+                    ],
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden"
+                  },
+                  {
+                    "conditionGroups": [
+                      {
+                        "conditions": [
+                          {
+                            "type": "instanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "2496-21e2-1870-e9b8",
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "type": "instanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "21c0-18db-03dd-ae07",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ],
+                        "conditionGroups": [
+                          {
+                            "conditions": [
+                              {
+                                "type": "atLeast",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "roster",
+                                "childId": "4d86-d6e9-8bca-0ad5",
+                                "shared": true,
+                                "includeChildSelections": true,
+                                "includeChildForces": true
+                              },
+                              {
+                                "type": "instanceOf",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "force",
+                                "childId": "c195-9a6a-a56b-4634",
+                                "shared": true,
+                                "includeChildSelections": true
+                              }
+                            ],
+                            "type": "and"
+                          }
+                        ],
+                        "type": "or"
+                      }
+                    ],
+                    "type": "set",
+                    "value": 0,
+                    "field": "52cd-be63-1c25-c9fe"
+                  },
+                  {
+                    "conditionGroups": [
+                      {
+                        "conditions": [
+                          {
+                            "type": "instanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "2496-21e2-1870-e9b8",
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "type": "instanceOf",
+                            "value": 1,
+                            "field": "selections",
+                            "scope": "force",
+                            "childId": "21c0-18db-03dd-ae07",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ],
+                        "conditionGroups": [
+                          {
+                            "conditions": [
+                              {
+                                "type": "atLeast",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "roster",
+                                "childId": "4d86-d6e9-8bca-0ad5",
+                                "shared": true,
+                                "includeChildSelections": true,
+                                "includeChildForces": true
+                              },
+                              {
+                                "type": "instanceOf",
+                                "value": 1,
+                                "field": "selections",
+                                "scope": "force",
+                                "childId": "c195-9a6a-a56b-4634",
+                                "shared": true,
+                                "includeChildSelections": true
+                              }
+                            ],
+                            "type": "and"
+                          }
+                        ],
+                        "type": "or"
+                      }
+                    ],
+                    "type": "set",
+                    "value": 0,
+                    "field": "a991-e08d-4a94-f1b1"
+                  }
+                ],
+                "import": true,
+                "name": "Pistola requiem",
+                "hidden": false,
+                "id": "2a4f-0712-0418-bac8",
+                "type": "selectionEntry",
+                "targetId": "2942-f783-d627-33c5",
+                "sortIndex": 3
+              },
+              {
+                "import": true,
+                "name": "Potenziamento Specifico di Legione",
+                "hidden": false,
+                "id": "8efe-861a-d1fd-23ca",
+                "type": "selectionEntryGroup",
+                "targetId": "ef74-faa7-0d36-762b",
+                "sortIndex": 5
+              },
+              {
+                "import": true,
+                "name": "Arcana di Prospero",
+                "hidden": false,
+                "id": "dc4d-d2e6-f755-12da",
+                "type": "selectionEntryGroup",
+                "targetId": "eafe-beb3-8d27-ec50",
+                "sortIndex": 6
+              },
+              {
+                "import": true,
+                "name": "Arcana del Culto",
+                "hidden": true,
+                "id": "815b-9da7-3c44-2bec",
+                "type": "selectionEntry",
+                "targetId": "1799-d9ae-6aa7-4ff0"
+              },
+              {
+                "modifiers": [
+                  {
+                    "conditions": [
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "forces",
+                        "scope": "primary-catalogue",
+                        "childId": "3256-29e9-1d7a-12a7",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ],
+                    "type": "set",
+                    "value": false,
+                    "field": "hidden"
+                  }
+                ],
+                "import": true,
+                "name": "Selezione dall’Armeria delle Legioni Spezzate",
+                "hidden": true,
+                "id": "cbae-4020-2392-a722",
+                "type": "selectionEntryGroup",
+                "targetId": "31b5-9fab-39ba-b1ab",
+                "sortIndex": 1
+              },
+              {
+                "modifiers": [
+                  {
+                    "conditions": [
+                      {
+                        "type": "atLeast",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "roster",
+                        "childId": "4d86-d6e9-8bca-0ad5",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "includeChildForces": true
+                      },
+                      {
+                        "type": "instanceOf",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "force",
+                        "childId": "c195-9a6a-a56b-4634",
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ],
+                    "type": "set",
+                    "value": false,
+                    "field": "hidden"
+                  }
+                ],
+                "import": true,
+                "name": "Le Armi della Disperazione",
+                "hidden": true,
+                "id": "8da4-e4c8-2ff0-0f97",
+                "type": "selectionEntryGroup",
+                "targetId": "e1d9-d2ce-e0fe-4f54",
+                "sortIndex": 3
+              },
+              {
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "ca00-0000-0000-002c"
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "type": "set",
+                    "value": 5,
+                    "field": "9893-c379-920b-8982"
+                  }
+                ],
+                "import": true,
+                "name": "Bombe termiche",
+                "hidden": false,
+                "id": "ca00-0000-0000-002d",
+                "type": "selectionEntry",
+                "targetId": "2eb4-687e-a515-ee3d",
+                "sortIndex": 4
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "entryLinks": [
+                  {
+                    "import": true,
+                    "name": "Fucile requiem Kraken",
+                    "hidden": false,
+                    "id": "ca00-0000-0000-002e",
+                    "type": "selectionEntry",
+                    "targetId": "38d9-2a64-e231-07a9"
+                  },
+                  {
+                    "import": true,
+                    "name": "Combiarmi della Legione",
+                    "hidden": false,
+                    "id": "ca00-0000-0000-002f",
+                    "type": "selectionEntryGroup",
+                    "targetId": "f335-622e-6b0a-6b08"
+                  }
+                ],
+                "constraints": [
+                  {
+                    "type": "min",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "ca00-0000-0000-0030"
+                  },
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "ca00-0000-0000-0031"
+                  }
+                ],
+                "name": "Può sostituire Fucile requiem Kraken con:",
+                "id": "ca00-0000-0000-0032",
+                "hidden": false
+              },
+              {
+                "entryLinks": [
+                  {
+                    "import": true,
+                    "name": "Daga potenziata",
+                    "hidden": false,
+                    "id": "ca00-0000-0000-0033",
+                    "type": "selectionEntry",
+                    "targetId": "d8d4-f400-7730-792a"
+                  },
+                  {
+                    "costs": [
+                      {
+                        "name": "Point(s)",
+                        "typeId": "9893-c379-920b-8982",
+                        "value": 5
+                      }
+                    ],
+                    "import": true,
+                    "name": "Spada potenziata",
+                    "hidden": false,
+                    "id": "ca00-0000-0000-0034",
+                    "type": "selectionEntry",
+                    "targetId": "59a9-57c1-fff9-ca75"
+                  },
+                  {
+                    "costs": [
+                      {
+                        "name": "Point(s)",
+                        "typeId": "9893-c379-920b-8982",
+                        "value": 5
+                      }
+                    ],
+                    "import": true,
+                    "name": "Ascia potenziata",
+                    "hidden": false,
+                    "id": "ca00-0000-0000-0035",
+                    "type": "selectionEntry",
+                    "targetId": "4861-b77a-620c-f0d6"
+                  },
+                  {
+                    "costs": [
+                      {
+                        "name": "Point(s)",
+                        "typeId": "9893-c379-920b-8982",
+                        "value": 5
+                      }
+                    ],
+                    "import": true,
+                    "name": "Mazza potenziata",
+                    "hidden": false,
+                    "id": "ca00-0000-0000-0036",
+                    "type": "selectionEntry",
+                    "targetId": "c4fa-659d-bf4b-bad1"
+                  },
+                  {
+                    "costs": [
+                      {
+                        "name": "Point(s)",
+                        "typeId": "9893-c379-920b-8982",
+                        "value": 5
+                      }
+                    ],
+                    "import": true,
+                    "name": "Lancia potenziata",
+                    "hidden": false,
+                    "id": "ca00-0000-0000-0037",
+                    "type": "selectionEntry",
+                    "targetId": "f56f-c410-b47c-58d9"
+                  }
+                ],
+                "constraints": [
+                  {
+                    "type": "min",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "ca00-0000-0000-0038"
+                  },
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "ca00-0000-0000-0039"
+                  }
+                ],
+                "name": "Può sostituire Daga potenziata con:",
+                "id": "ca00-0000-0000-003a",
+                "hidden": false
+              }
+            ],
+            "type": "model",
+            "import": true,
+            "name": "Cacciatore Mortis",
+            "hidden": false,
+            "id": "ca00-0000-0000-003b"
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "[Alleanza]",
+            "id": "ca00-0000-0000-003c",
+            "hidden": false,
+            "type": "profile",
+            "targetId": "bb66-f1f6-4d65-5a07"
+          },
+          {
+            "name": "[Legiones Astartes]",
+            "id": "ca00-0000-0000-003d",
+            "hidden": false,
+            "type": "profile",
+            "targetId": "641c-ca0a-7093-4525"
+          },
+          {
+            "comment": "9",
+            "modifiers": [
+              {
+                "type": "set",
+                "value": "Infiltrazione (9)",
+                "field": "name"
+              }
+            ],
+            "name": "Infiltrazione (X)",
+            "id": "ca00-0000-0000-003e",
+            "hidden": false,
+            "type": "rule",
+            "targetId": "f330-254e-1a98-798a"
+          },
+          {
+            "modifiers": [
+              {
+                "type": "replace",
+                "value": 3,
+                "field": "name",
+                "arg": "X"
+              },
+              {
+                "conditions": [
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "roster",
+                    "childId": "4ec2-4dab-205b-36a2",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  },
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "primary-catalogue",
+                    "childId": "c195-9a6a-a56b-4634",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "type": "set",
+                "value": false,
+                "field": "hidden"
+              }
+            ],
+            "name": "Eroi Spacciati (X)",
+            "id": "ca00-0000-0000-003f",
+            "hidden": true,
+            "type": "rule",
+            "targetId": "aea9-7451-7b2c-5b40"
+          },
+          {
+            "name": "Assassini in Agguato",
+            "id": "ca00-0000-0000-0042",
+            "hidden": false,
+            "type": "rule",
+            "targetId": "ca00-0000-0000-0001"
+          }
+        ],
+        "entryLinks": [
+          {
+            "entryLinks": [
+              {
+                "import": true,
+                "name": "Benefici Primari",
+                "hidden": false,
+                "id": "ca00-0000-0000-0044",
+                "type": "selectionEntryGroup",
+                "targetId": "a396-b846-c263-6767"
+              }
+            ],
+            "import": true,
+            "name": "Vantaggio Primario",
+            "hidden": false,
+            "id": "ca00-0000-0000-0045",
+            "type": "selectionEntry",
+            "targetId": "3fa2-78b1-637f-7fb2"
+          },
+          {
+            "import": true,
+            "name": "Giuramento/i del Momento",
+            "hidden": true,
+            "id": "ca00-0000-0000-0046",
+            "type": "selectionEntryGroup",
+            "targetId": "fd0c-8569-5b52-0ce8"
+          },
+          {
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "forces",
+                    "scope": "primary-catalogue",
+                    "childId": "3256-29e9-1d7a-12a7",
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ],
+                "type": "set",
+                "value": false,
+                "field": "hidden"
+              }
+            ],
+            "import": true,
+            "name": "Tattiche Mutabili",
+            "hidden": true,
+            "id": "ca00-0000-0000-0047",
+            "type": "selectionEntryGroup",
+            "targetId": "aa11-a886-4820-2984"
+          }
+        ],
+        "type": "unit",
+        "import": true,
+        "name": "Cacciatore Mortis",
+        "hidden": false,
+        "id": "ca00-0000-0000-0008",
+        "sortIndex": 10
+      },
+      {
+        "costs": [
+          {
+            "name": "Point(s)",
+            "typeId": "9893-c379-920b-8982",
             "value": 95
           },
           {
@@ -73890,7 +74685,7 @@
               {
                 "name": "Point(s)",
                 "typeId": "9893-c379-920b-8982",
-                "value": 18
+                "value": 24
               },
               {
                 "name": "Asset Point(s)",
@@ -73937,7 +74732,7 @@
                     "typeId": "3120-8275-e537-ecd2"
                   },
                   {
-                    "$text": "1",
+                    "$text": "2",
                     "name": "Fe",
                     "typeId": "f5cc-79a3-d302-cc1d"
                   },
@@ -73947,7 +74742,7 @@
                     "typeId": "af9d-7db8-dc95-71c1"
                   },
                   {
-                    "$text": "1",
+                    "$text": "2",
                     "name": "A",
                     "typeId": "024e-bdb1-7982-25a0"
                   },
@@ -74885,9 +75680,7 @@
                 "hidden": true,
                 "defaultSelectionEntryId": "e8bd-08f3-7a1d-3324",
                 "sortIndex": 2
-              }
-            ],
-            "entryLinks": [
+              },
               {
                 "constraints": [
                   {
@@ -74896,27 +75689,143 @@
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
-                    "id": "e34d-1e4f-bfdf-8f81",
-                    "includeChildSelections": false
+                    "id": "ca00-0000-0000-0018",
+                    "automatic": true
                   },
                   {
-                    "type": "max",
-                    "value": 2,
+                    "type": "min",
+                    "value": 0,
                     "field": "selections",
-                    "scope": "unit",
+                    "scope": "parent",
                     "shared": true,
-                    "id": "1807-eb89-54d4-c80c",
-                    "includeChildSelections": true
+                    "id": "ca00-0000-0000-0019",
+                    "automatic": true
                   }
                 ],
-                "import": true,
-                "name": "Equipaggiamento di Legione",
+                "modifiers": [
+                  {
+                    "conditionGroups": [
+                      {
+                        "conditions": [
+                          {
+                            "type": "equalTo",
+                            "value": 0,
+                            "field": "selections",
+                            "scope": "model",
+                            "childId": "38d9-2a64-e231-07a9",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ],
+                        "type": "and"
+                      }
+                    ],
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden"
+                  },
+                  {
+                    "conditionGroups": [
+                      {
+                        "conditions": [
+                          {
+                            "type": "equalTo",
+                            "value": 0,
+                            "field": "selections",
+                            "scope": "model",
+                            "childId": "38d9-2a64-e231-07a9",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ],
+                        "type": "and"
+                      }
+                    ],
+                    "type": "set",
+                    "value": 0,
+                    "field": "ca00-0000-0000-0018"
+                  },
+                  {
+                    "conditionGroups": [
+                      {
+                        "conditions": [
+                          {
+                            "type": "equalTo",
+                            "value": 0,
+                            "field": "selections",
+                            "scope": "model",
+                            "childId": "38d9-2a64-e231-07a9",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ],
+                        "type": "and"
+                      }
+                    ],
+                    "type": "set",
+                    "value": 0,
+                    "field": "ca00-0000-0000-0019"
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "costs": [
+                      {
+                        "name": "Point(s)",
+                        "typeId": "9893-c379-920b-8982",
+                        "value": 1
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "ca00-0000-0000-001a"
+                      }
+                    ],
+                    "import": true,
+                    "name": "Baionetta",
+                    "hidden": false,
+                    "id": "ca00-0000-0000-001b",
+                    "type": "selectionEntry",
+                    "targetId": "3484-1bd3-cb74-7abe"
+                  },
+                  {
+                    "costs": [
+                      {
+                        "name": "Point(s)",
+                        "typeId": "9893-c379-920b-8982",
+                        "value": 2
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "ca00-0000-0000-001c"
+                      }
+                    ],
+                    "import": true,
+                    "name": "Baionetta a catena",
+                    "hidden": false,
+                    "id": "ca00-0000-0000-001d",
+                    "type": "selectionEntry",
+                    "targetId": "e410-d998-bd3e-c0ea"
+                  }
+                ],
+                "name": "Può selezionare uno dei seguenti:",
+                "id": "ca00-0000-0000-001e",
                 "hidden": false,
-                "id": "3bcb-1fb0-493f-4812",
-                "type": "selectionEntryGroup",
-                "targetId": "0e69-ccf1-cde7-acaf",
-                "sortIndex": 4
-              },
+                "sortIndex": 8
+              }
+            ],
+            "entryLinks": [
               {
                 "modifiers": [
                   {
@@ -75179,6 +76088,70 @@
                 "type": "selectionEntryGroup",
                 "targetId": "e1d9-d2ce-e0fe-4f54",
                 "sortIndex": 2
+              },
+              {
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "ca00-0000-0000-0012",
+                    "includeChildSelections": false
+                  },
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "unit",
+                    "shared": true,
+                    "id": "ca00-0000-0000-0013",
+                    "includeChildSelections": true
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "Point(s)",
+                    "typeId": "9893-c379-920b-8982",
+                    "value": 10
+                  }
+                ],
+                "import": true,
+                "name": "Scanner predittivo",
+                "hidden": false,
+                "id": "ca00-0000-0000-0014",
+                "type": "selectionEntry",
+                "targetId": "fede-99f5-4c76-4659",
+                "sortIndex": 4
+              },
+              {
+                "constraints": [
+                  {
+                    "type": "min",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "ca00-0000-0000-0015",
+                    "automatic": true
+                  },
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "ca00-0000-0000-0016",
+                    "automatic": true
+                  }
+                ],
+                "import": true,
+                "name": "Daga potenziata",
+                "hidden": false,
+                "id": "ca00-0000-0000-0017",
+                "type": "selectionEntry",
+                "targetId": "d8d4-f400-7730-792a"
               }
             ],
             "categoryLinks": [
@@ -75227,7 +76200,7 @@
               {
                 "characteristics": [
                   {
-                    "$text": "Fanteria (Sergente, Schermagliatore)",
+                    "$text": "Fanteria (Schermagliatore, Sergente)",
                     "name": "Tipo",
                     "typeId": "50fc-9241-d4a2-045b"
                   },
@@ -75257,7 +76230,7 @@
                     "typeId": "3120-8275-e537-ecd2"
                   },
                   {
-                    "$text": "1",
+                    "$text": "2",
                     "name": "Fe",
                     "typeId": "f5cc-79a3-d302-cc1d"
                   },
@@ -75267,7 +76240,7 @@
                     "typeId": "af9d-7db8-dc95-71c1"
                   },
                   {
-                    "$text": "1",
+                    "$text": "3",
                     "name": "A",
                     "typeId": "024e-bdb1-7982-25a0"
                   },
@@ -75527,15 +76500,6 @@
                     "type": "selectionEntryGroup",
                     "targetId": "f335-622e-6b0a-6b08",
                     "sortIndex": 4
-                  },
-                  {
-                    "import": true,
-                    "name": "Armi da Mischia del Sergente di Legione",
-                    "hidden": false,
-                    "id": "8ccd-adcf-36c7-1a38",
-                    "type": "selectionEntryGroup",
-                    "targetId": "b8d7-8ff0-721e-a963",
-                    "sortIndex": 5
                   },
                   {
                     "modifiers": [
@@ -75856,15 +76820,6 @@
                   },
                   {
                     "import": true,
-                    "name": "Armi da Mischia del Sergente di Legione",
-                    "hidden": false,
-                    "id": "9575-573e-299f-56d6",
-                    "type": "selectionEntryGroup",
-                    "targetId": "b8d7-8ff0-721e-a963",
-                    "sortIndex": 3
-                  },
-                  {
-                    "import": true,
                     "name": "Pistole di Legione",
                     "hidden": false,
                     "id": "e075-d265-7580-f011",
@@ -76154,6 +77109,149 @@
                 "hidden": false,
                 "defaultSelectionEntryId": "9973-3d5a-205f-70ff",
                 "sortIndex": 2
+              },
+              {
+                "constraints": [
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "ca00-0000-0000-0022",
+                    "automatic": true
+                  },
+                  {
+                    "type": "min",
+                    "value": 0,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "ca00-0000-0000-0023",
+                    "automatic": true
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "conditionGroups": [
+                      {
+                        "conditions": [
+                          {
+                            "type": "equalTo",
+                            "value": 0,
+                            "field": "selections",
+                            "scope": "model",
+                            "childId": "38d9-2a64-e231-07a9",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ],
+                        "type": "and"
+                      }
+                    ],
+                    "type": "set",
+                    "value": true,
+                    "field": "hidden"
+                  },
+                  {
+                    "conditionGroups": [
+                      {
+                        "conditions": [
+                          {
+                            "type": "equalTo",
+                            "value": 0,
+                            "field": "selections",
+                            "scope": "model",
+                            "childId": "38d9-2a64-e231-07a9",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ],
+                        "type": "and"
+                      }
+                    ],
+                    "type": "set",
+                    "value": 0,
+                    "field": "ca00-0000-0000-0022"
+                  },
+                  {
+                    "conditionGroups": [
+                      {
+                        "conditions": [
+                          {
+                            "type": "equalTo",
+                            "value": 0,
+                            "field": "selections",
+                            "scope": "model",
+                            "childId": "38d9-2a64-e231-07a9",
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ],
+                        "type": "and"
+                      }
+                    ],
+                    "type": "set",
+                    "value": 0,
+                    "field": "ca00-0000-0000-0023"
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "costs": [
+                      {
+                        "name": "Point(s)",
+                        "typeId": "9893-c379-920b-8982",
+                        "value": 1
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "ca00-0000-0000-0024"
+                      }
+                    ],
+                    "import": true,
+                    "name": "Baionetta",
+                    "hidden": false,
+                    "id": "ca00-0000-0000-0025",
+                    "type": "selectionEntry",
+                    "targetId": "3484-1bd3-cb74-7abe"
+                  },
+                  {
+                    "costs": [
+                      {
+                        "name": "Point(s)",
+                        "typeId": "9893-c379-920b-8982",
+                        "value": 2
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "type": "max",
+                        "value": 1,
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "id": "ca00-0000-0000-0026"
+                      }
+                    ],
+                    "import": true,
+                    "name": "Baionetta a catena",
+                    "hidden": false,
+                    "id": "ca00-0000-0000-0027",
+                    "type": "selectionEntry",
+                    "targetId": "e410-d998-bd3e-c0ea"
+                  }
+                ],
+                "name": "Può selezionare uno dei seguenti:",
+                "id": "ca00-0000-0000-0028",
+                "hidden": false,
+                "sortIndex": 8
               }
             ],
             "entryLinks": [
@@ -76254,6 +77352,34 @@
                 "type": "selectionEntryGroup",
                 "targetId": "e1d9-d2ce-e0fe-4f54",
                 "sortIndex": 2
+              },
+              {
+                "constraints": [
+                  {
+                    "type": "min",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "ca00-0000-0000-001f",
+                    "automatic": true
+                  },
+                  {
+                    "type": "max",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "id": "ca00-0000-0000-0020",
+                    "automatic": true
+                  }
+                ],
+                "import": true,
+                "name": "Daga potenziata",
+                "hidden": false,
+                "id": "ca00-0000-0000-0021",
+                "type": "selectionEntry",
+                "targetId": "d8d4-f400-7730-792a"
               }
             ],
             "modifiers": [
@@ -76301,7 +77427,7 @@
           {
             "name": "Point(s)",
             "typeId": "9893-c379-920b-8982",
-            "value": 33
+            "value": 39
           },
           {
             "name": "Asset Point(s)",
@@ -76385,6 +77511,13 @@
             "hidden": true,
             "type": "rule",
             "targetId": "aea9-7451-7b2c-5b40"
+          },
+          {
+            "name": "Assassini in Agguato",
+            "id": "ca00-0000-0000-0011",
+            "hidden": false,
+            "type": "rule",
+            "targetId": "ca00-0000-0000-0001"
           }
         ],
         "modifiers": [
@@ -76407,7 +77540,7 @@
         ],
         "type": "unit",
         "import": true,
-        "name": "Squadra di Cacciatori",
+        "name": "Cacciatori Elite",
         "hidden": false,
         "id": "f1c4-6d65-d660-f16f",
         "sortIndex": 26
@@ -206592,6 +207725,22 @@
         "categoryLinks": [
           {
             "targetId": "6dbf-654a-f06f-2d69",
+            "id": "ca00-0000-0000-0048",
+            "primary": true,
+            "name": "Comando"
+          }
+        ],
+        "import": true,
+        "name": "Cacciatore Mortis",
+        "hidden": false,
+        "id": "ca00-0000-0000-0049",
+        "type": "selectionEntry",
+        "targetId": "ca00-0000-0000-0008"
+      },
+      {
+        "categoryLinks": [
+          {
+            "targetId": "6dbf-654a-f06f-2d69",
             "id": "e2e2-ebf4-2680-160d",
             "primary": true,
             "name": "Comando"
@@ -206793,10 +207942,26 @@
             "type": "set-primary",
             "value": "5c0d-4d49-44e2-0a99",
             "field": "category"
+          },
+          {
+            "conditions": [
+              {
+                "type": "instanceOf",
+                "value": 1,
+                "field": "forces",
+                "scope": "force",
+                "childId": "ca00-0000-0000-000e",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ],
+            "type": "set-primary",
+            "value": "ca00-0000-0000-0004",
+            "field": "category"
           }
         ],
         "import": true,
-        "name": "Squadra di Cacciatori",
+        "name": "Cacciatori Elite",
         "hidden": false,
         "id": "3487-3ac1-d5c9-a405",
         "type": "selectionEntry",
@@ -207568,7 +208733,25 @@
         "hidden": false,
         "id": "6c98-3acf-65bb-99b0",
         "type": "selectionEntry",
-        "targetId": "0816-621f-d49d-558c"
+        "targetId": "0816-621f-d49d-558c",
+        "modifiers": [
+          {
+            "conditions": [
+              {
+                "type": "instanceOf",
+                "value": 1,
+                "field": "forces",
+                "scope": "force",
+                "childId": "ca00-0000-0000-000e",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ],
+            "type": "set-primary",
+            "value": "ca00-0000-0000-0005",
+            "field": "category"
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -222034,6 +223217,149 @@
             "name": "Esemplari delle Legioni",
             "hidden": true,
             "id": "8a46-1f62-6a0f-5f59"
+          },
+          {
+            "constraints": [
+              {
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "ca00-0000-0000-004c"
+              }
+            ],
+            "rules": [
+              {
+                "description": "Questo Vantaggio primario può essere selezionato unicamente per Unità appartenenti a un Distaccamento Principale Falange Cacciatrice dei Cieli.\nI Modelli con il Tipo Cavalleria in un’Unità selezionata per riempire un Riquadro con questo Vantaggio Primario ottengono le Regole Speciali Ammantato (6+) e Movimento in Copertura.",
+                "name": "Cavalieri Esperti",
+                "id": "ca00-0000-0000-004d",
+                "hidden": true
+              }
+            ],
+            "infoLinks": [
+              {
+                "modifiers": [
+                  {
+                    "type": "set",
+                    "value": "Ammantato (6+)",
+                    "field": "name"
+                  }
+                ],
+                "name": "Ammantato (X)",
+                "id": "ca00-0000-0000-004a",
+                "hidden": false,
+                "type": "rule",
+                "targetId": "c7e7-3bad-3de0-d6cc"
+              },
+              {
+                "name": "Movimento in Copertura",
+                "id": "ca00-0000-0000-004b",
+                "hidden": false,
+                "type": "rule",
+                "targetId": "44d9-f20d-00bf-dc98"
+              }
+            ],
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "ca00-0000-0000-000b",
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ],
+                "type": "set",
+                "value": false,
+                "field": "hidden"
+              }
+            ],
+            "type": "upgrade",
+            "import": true,
+            "name": "Cavalieri Esperti",
+            "hidden": true,
+            "id": "ca00-0000-0000-004e"
+          },
+          {
+            "constraints": [
+              {
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "id": "ca00-0000-0000-0050"
+              }
+            ],
+            "rules": [
+              {
+                "description": "Questo Vantaggio primario può essere selezionato unicamente per Unità appartenenti a un Distaccamento Principale Furia degli Antichi.\nQuesto Vantaggio Primario può essere selezionato solo per un Riquadro di Organizzazione che contenga un Modello con il Tipo Camminatore e privo del Sottotipo Malefico.\nI Modelli in un’Unità selezionata per riempire un Riquadro con questo Vantaggio Primario ottengono la Regola Speciale Guerriero Eterno (1).",
+                "name": "Antico della Guerra",
+                "id": "ca00-0000-0000-0051",
+                "hidden": true
+              }
+            ],
+            "infoLinks": [
+              {
+                "modifiers": [
+                  {
+                    "type": "set",
+                    "value": "Guerriero Eterno (1)",
+                    "field": "name"
+                  }
+                ],
+                "name": "Guerriero Eterno (X)",
+                "id": "ca00-0000-0000-004f",
+                "hidden": false,
+                "type": "rule",
+                "targetId": "15b4-9e4a-f361-c5a3"
+              }
+            ],
+            "modifiers": [
+              {
+                "conditions": [
+                  {
+                    "type": "instanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "ca00-0000-0000-000a",
+                    "shared": true,
+                    "includeChildSelections": true
+                  },
+                  {
+                    "type": "atLeast",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "unit",
+                    "childId": "38d4-d720-8009-acd3",
+                    "shared": true,
+                    "includeChildSelections": true
+                  },
+                  {
+                    "type": "notInstanceOf",
+                    "value": 1,
+                    "field": "selections",
+                    "scope": "unit",
+                    "childId": "2de1-ddd6-ebb4-10df",
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ],
+                "type": "set",
+                "value": false,
+                "field": "hidden"
+              }
+            ],
+            "type": "upgrade",
+            "import": true,
+            "name": "Antico della Guerra",
+            "hidden": true,
+            "id": "ca00-0000-0000-0052"
           }
         ],
         "entryLinks": [
@@ -238583,7 +239909,7 @@
     "name": "Legiones Astartes",
     "gameSystemId": "sys-b976-0013-2f97-437b",
     "gameSystemRevision": 1,
-    "revision": 75,
+    "revision": 76,
     "authorName": "The4D6",
     "battleScribeVersion": 2.03,
     "type": "catalogue",
