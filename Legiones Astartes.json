@@ -207174,7 +207174,35 @@
         "hidden": false,
         "id": "28b1-8f09-464f-d1d5",
         "type": "selectionEntry",
-        "targetId": "ca07-1c1d-3788-c9e5"
+        "targetId": "ca07-1c1d-3788-c9e5",
+        "modifiers": [
+          {
+            "conditions": [
+              {
+                "type": "instanceOf",
+                "value": 1,
+                "field": "forces",
+                "scope": "force",
+                "childId": "b7a1-629f-9d60-c2a9",
+                "shared": true,
+                "includeChildSelections": true
+              },
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "ca00-0000-0000-0009",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "type": "set",
+            "value": true,
+            "field": "hidden"
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -209013,7 +209041,35 @@
         "hidden": false,
         "id": "92b5-9340-df96-6375",
         "type": "selectionEntry",
-        "targetId": "a7a8-9dd5-69b2-a598"
+        "targetId": "a7a8-9dd5-69b2-a598",
+        "modifiers": [
+          {
+            "conditions": [
+              {
+                "type": "instanceOf",
+                "value": 1,
+                "field": "forces",
+                "scope": "force",
+                "childId": "b7a1-629f-9d60-c2a9",
+                "shared": true,
+                "includeChildSelections": true
+              },
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "ca00-0000-0000-0009",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "type": "set",
+            "value": true,
+            "field": "hidden"
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -209029,7 +209085,35 @@
         "hidden": false,
         "id": "c6aa-db21-1ce7-6b8b",
         "type": "selectionEntry",
-        "targetId": "b3e6-be98-5b83-87b4"
+        "targetId": "b3e6-be98-5b83-87b4",
+        "modifiers": [
+          {
+            "conditions": [
+              {
+                "type": "instanceOf",
+                "value": 1,
+                "field": "forces",
+                "scope": "force",
+                "childId": "b7a1-629f-9d60-c2a9",
+                "shared": true,
+                "includeChildSelections": true
+              },
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "ca00-0000-0000-0009",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "type": "set",
+            "value": true,
+            "field": "hidden"
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -209045,7 +209129,35 @@
         "hidden": false,
         "id": "9ec8-017f-36c4-7b82",
         "type": "selectionEntry",
-        "targetId": "7d7b-1430-d550-9fe6"
+        "targetId": "7d7b-1430-d550-9fe6",
+        "modifiers": [
+          {
+            "conditions": [
+              {
+                "type": "instanceOf",
+                "value": 1,
+                "field": "forces",
+                "scope": "force",
+                "childId": "b7a1-629f-9d60-c2a9",
+                "shared": true,
+                "includeChildSelections": true
+              },
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "ca00-0000-0000-0009",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "type": "set",
+            "value": true,
+            "field": "hidden"
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -209061,7 +209173,35 @@
         "hidden": false,
         "id": "8590-270a-1a2a-2739",
         "type": "selectionEntry",
-        "targetId": "af99-c4c6-cde2-2ee1"
+        "targetId": "af99-c4c6-cde2-2ee1",
+        "modifiers": [
+          {
+            "conditions": [
+              {
+                "type": "instanceOf",
+                "value": 1,
+                "field": "forces",
+                "scope": "force",
+                "childId": "b7a1-629f-9d60-c2a9",
+                "shared": true,
+                "includeChildSelections": true
+              },
+              {
+                "type": "atLeast",
+                "value": 1,
+                "field": "selections",
+                "scope": "roster",
+                "childId": "ca00-0000-0000-0009",
+                "shared": true,
+                "includeChildSelections": true,
+                "includeChildForces": true
+              }
+            ],
+            "type": "set",
+            "value": true,
+            "field": "hidden"
+          }
+        ]
       },
       {
         "categoryLinks": [
@@ -239909,7 +240049,7 @@
     "name": "Legiones Astartes",
     "gameSystemId": "sys-b976-0013-2f97-437b",
     "gameSystemRevision": 1,
-    "revision": 77,
+    "revision": 78,
     "authorName": "The4D6",
     "battleScribeVersion": 2.03,
     "type": "catalogue",

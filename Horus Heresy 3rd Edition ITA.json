@@ -26185,7 +26185,7 @@
                   }
                 ],
                 "type": "add",
-                "value": "«Nucleo di Ufficiali» non è selezionabile in un'Armata che utilizzi il Distaccamento Principale «Furia degli Antichi».",
+                "value": "«Corpo degli Ufficiali» non è selezionabile in un'Armata che utilizzi il Distaccamento Principale «Furia degli Antichi».",
                 "field": "error"
               },
               {
@@ -26202,7 +26202,7 @@
                   }
                 ],
                 "type": "add",
-                "value": "«Nucleo di Ufficiali» non è selezionabile in un'Armata che utilizzi il Distaccamento Principale «Falange Cacciatrice dei Cieli».",
+                "value": "«Corpo degli Ufficiali» non è selezionabile in un'Armata che utilizzi il Distaccamento Principale «Falange Cacciatrice dei Cieli».",
                 "field": "error"
               },
               {
@@ -26219,7 +26219,7 @@
                   }
                 ],
                 "type": "add",
-                "value": "«Nucleo di Ufficiali» non è selezionabile in un'Armata che utilizzi il Distaccamento Principale «Assalto Orbitale».",
+                "value": "«Corpo degli Ufficiali» non è selezionabile in un'Armata che utilizzi il Distaccamento Principale «Assalto Orbitale».",
                 "field": "error"
               },
               {
@@ -26236,7 +26236,7 @@
                   }
                 ],
                 "type": "add",
-                "value": "«Nucleo di Ufficiali» non è selezionabile in un'Armata che utilizzi il Distaccamento Principale «Punta di Lancia Corazzata».",
+                "value": "«Corpo degli Ufficiali» non è selezionabile in un'Armata che utilizzi il Distaccamento Principale «Punta di Lancia Corazzata».",
                 "field": "error"
               }
             ],
@@ -26267,13 +26267,13 @@
                 "value": 1
               }
             ],
-            "name": "Nucleo di Ufficiali",
+            "name": "Corpo degli Ufficiali",
             "id": "90b7-c0fa-a9e1-6765",
             "hidden": true,
             "sortIndex": 12,
             "profiles": [
               {
-                "name": "Apice - Nucleo di Ufficiali",
+                "name": "Apice - Corpo degli Ufficiali",
                 "typeId": "7c4f-ca47-b489-3125",
                 "typeName": "Descrizione del Distaccamento",
                 "hidden": false,
@@ -90814,7 +90814,7 @@
             "type": "forceEntry"
           },
           {
-            "name": "Apice - Nucleo di Ufficiali",
+            "name": "Apice - Corpo degli Ufficiali",
             "id": "9e9e-bf66-ebd3-1ebc",
             "hidden": true,
             "targetId": "90b7-c0fa-a9e1-6765",
@@ -107975,7 +107975,7 @@
             "type": "forceEntry"
           },
           {
-            "name": "Apice - Nucleo di Ufficiali",
+            "name": "Apice - Corpo degli Ufficiali",
             "id": "4993-1bb6-e9ac-c3a4",
             "hidden": false,
             "targetId": "90b7-c0fa-a9e1-6765",
@@ -113254,7 +113254,7 @@
     "id": "sys-b976-0013-2f97-437b",
     "name": "Horus Heresy 3ª Edizione ITA",
     "battleScribeVersion": 2.03,
-    "revision": 75,
+    "revision": 76,
     "type": "gameSystem",
     "authorName": "The4D6",
     "authorContact": "https://github.com/tmigliorini/horus-heresy-3rd-edition-ita/issues",
