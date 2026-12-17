@@ -1910,6 +1910,16 @@
         "name": "Cacciatore Mortis",
         "id": "ca00-0000-0000-0006",
         "hidden": false
+      },
+      {
+        "name": "Slaanesh",
+        "id": "e7b7-e508-e6c9-58ba",
+        "hidden": false
+      },
+      {
+        "name": "Disallineamento",
+        "id": "ee84-02b2-5444-e62b",
+        "hidden": false
       }
     ],
     "forceEntries": [
@@ -113204,6 +113214,106 @@
         "name": "Terreno Zone Mortalis",
         "hidden": false,
         "id": "a017-5adc-fa89-dd16"
+      },
+      {
+        "name": "Esemplare di Malevolenza",
+        "id": "28ef-7f7e-fe78-f0dc",
+        "hidden": true,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "001f-0576-5aa6-043b",
+            "automatic": true,
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "a4b8-2c41-7316-cbb9",
+            "field": "selections",
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "c1cd-77fe-6431-ac52",
+            "field": "selections",
+            "includeChildSelections": true,
+            "scope": "parent",
+            "shared": true,
+            "type": "min",
+            "value": 0
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": false,
+            "conditions": [
+              {
+                "childId": "b3ac-8527-d0ec-21a7",
+                "field": "selections",
+                "scope": "ancestor",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "001f-0576-5aa6-043b",
+            "type": "set",
+            "value": 0,
+            "conditions": [
+              {
+                "childId": "6a03-452b-5657-bda4",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "c1cd-77fe-6431-ac52",
+            "type": "set",
+            "value": 0,
+            "conditions": [
+              {
+                "childId": "6a03-452b-5657-bda4",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "rules": [
+          {
+            "name": "Vantaggio Primario Esemplare di Malevolenza",
+            "id": "a60b-971a-c97d-5d5f",
+            "description": "Viene aggiunto un Riquadro di Organizzazione aggiuntivo al Distaccamento che include questo Riquadro Primario, che può essere di qualsiasi Ruolo sul Campo di Battaglia eccetto Alto Comando, Comando, Generale o Sovrano della Guerra, e che può essere riempito solo da un’Unità selezionata dalla sezione Machina Malefica della lista dell’esercito del Mechanicum Taghmata. Questo Vantaggio può essere selezionato solo una volta per Distaccamento.\n \nNota che il Vantaggio Primario Esemplare di Malevolenza può essere selezionato se l’Unità scelta per riempire il Riquadro Primario ha il Sottotipo Unico, allo stesso modo del Vantaggio Primario Beneficio Logistico. Tuttavia, il Vantaggio Primario Esemplare di Malevolenza può essere selezionato solo una volta per Distaccamento e non può essere selezionato se per quel Distaccamento è selezionato anche il Vantaggio Primario Beneficio Logistico.",
+            "hidden": false
+          }
+        ],
+        "infoLinks": [],
+        "profiles": [],
+        "selectionEntries": [],
+        "selectionEntryGroups": [],
+        "entryLinks": []
       }
     ],
     "entryLinks": [
@@ -113254,7 +113364,7 @@
     "id": "sys-b976-0013-2f97-437b",
     "name": "Horus Heresy 3ª Edizione ITA",
     "battleScribeVersion": 2.03,
-    "revision": 76,
+    "revision": 77,
     "type": "gameSystem",
     "authorName": "The4D6",
     "authorContact": "https://github.com/tmigliorini/horus-heresy-3rd-edition-ita/issues",

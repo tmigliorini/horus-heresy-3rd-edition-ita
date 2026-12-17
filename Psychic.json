@@ -1425,6 +1425,250 @@
         "name": "Maligno",
         "hidden": false,
         "id": "7c9f-29fc-0fe6-41ee"
+      },
+      {
+        "name": "Tessitura del Fato",
+        "id": "f48c-34a7-c395-be6c",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Metamorfosi",
+            "id": "76e9-b5a7-806a-d2fa",
+            "hidden": false,
+            "typeId": "9dfb-2fa3-00e7-8cfd",
+            "typeName": "Potere Psionico",
+            "characteristics": [
+              {
+                "name": "Innesco",
+                "$text": "Il Giocatore Attivo può scegliere di Manifestare il Potere Psionico Metamorfosi nella Fase di Tiro",
+                "typeId": "1be9-f118-1cf3-357e"
+              },
+              {
+                "name": "Fulcro",
+                "$text": "il Fulcro del Potere deve essere un Modello con il Tratto Tessifato e deve essere Controllato dal Giocatore Attivo",
+                "typeId": "3f2d-f6e7-e6d3-1f86"
+              },
+              {
+                "name": "Bersaglio",
+                "$text": "l’Unità Bersaglio deve essere un’Unità senza Modelli con il Tipo Veicolo, sotto il controllo del Giocatore Reattivo, con almeno un Modello entro 15\" dal Fulcro e con Linea di Vista verso il Fulcro.",
+                "typeId": "2ba0-fbf8-ed6c-3770"
+              },
+              {
+                "name": "Durata",
+                "$text": "se Manifestato con successo, gli effetti del Potere Psionico sono risolti immediatamente.",
+                "typeId": "d7d5-5b31-5b37-66c4"
+              },
+              {
+                "name": "Procedura",
+                "$text": "1. Una volta decisi il Fulcro e l’Unità Bersaglio, il Giocatore Controllante dell’Unità Bersaglio deve effettuare una Prova di Resistenza. Se la Caratteristica Volontà del Fulcro è maggiore della Caratteristica Volontà del Bersaglio, il risultato della Prova di Resistenza è modificato della differenza tra le Caratteristiche; per esempio, se la Caratteristica Volontà del Fulcro è 10 e quella del Bersaglio è 8, il risultato della Prova di Resistenza è modificato di +2. Allo stesso modo, se la Caratteristica Volontà del Fulcro è inferiore alla Caratteristica Volontà del Bersaglio, la Prova di Resistenza è modificata della differenza; per esempio, se la Caratteristica Volontà del Fulcro è 7 e quella del Bersaglio è 9, il risultato della Prova di Resistenza è modificato di -2. I Modelli senza Caratteristica Volontà sono considerati avere una Caratteristica Volontà di 12 ai fini della risoluzione di questo Potere Psionico.\n2. Se la Prova di Resistenza è fallita, il Giocatore Controllante dell’Unità Bersaglio deve tirare sulla tabella seguente, e l’Unità Bersaglio guadagna lo Status Tattico corrispondente:\n\n\n1 - Inchiodato\n2-3 Stordito\n4-6 Soppresso\n\n\n3. Se la Prova di Resistenza è superata non ci sono ulteriori effetti.",
+                "typeId": "3804-b2cf-9f1a-4ff0"
+              }
+            ]
+          },
+          {
+            "name": "Distorsione di Fase",
+            "id": "2ffc-7fa3-2eab-0aee",
+            "hidden": false,
+            "typeId": "9dfb-2fa3-00e7-8cfd",
+            "typeName": "Potere Psionico",
+            "characteristics": [
+              {
+                "name": "Innesco",
+                "$text": "Il Giocatore Attivo può scegliere di Manifestare il Potere Psionico Distorsione di Fase nella Fase di Tiro",
+                "typeId": "1be9-f118-1cf3-357e"
+              },
+              {
+                "name": "Fulcro",
+                "$text": "il Fulcro del Potere deve essere un Modello con il Tratto Tessifato e deve essere Controllato dal Giocatore Attivo",
+                "typeId": "3f2d-f6e7-e6d3-1f86"
+              },
+              {
+                "name": "Bersaglio",
+                "$text": "il Bersaglio di questo Potere deve essere una zona di Terreno di Area Medio o Pesante non più grande di 10\" in alcuna dimensione. Se sul Campo di Battaglia non è presente Terreno di Area di questo tipo, il Bersaglio di questo Potere deve essere un singolo punto all’interno di una zona di Terreno Medio o Pesante.",
+                "typeId": "2ba0-fbf8-ed6c-3770"
+              },
+              {
+                "name": "Durata",
+                "$text": "se Manifestato con successo, gli effetti di questo Potere Psionico durano fino alla fine della Fase di Tiro del Giocatore Avversario.",
+                "typeId": "d7d5-5b31-5b37-66c4"
+              },
+              {
+                "name": "Procedura",
+                "$text": "1. Una volta decisi il Fulcro e il Bersaglio, effettua una Prova di Manifestazione.\n2. Se la Prova di Manifestazione ha successo, la zona di Terreno di Area selezionata, o tutto il Terreno di Area entro 5\" dal punto selezionato all’interno di una zona di Terreno di Area, non blocca la Linea di Vista per la durata dell’effetto di questo Potere.\n3. Se la Prova di Manifestazione fallisce non ci sono ulteriori effetti.",
+                "typeId": "3804-b2cf-9f1a-4ff0"
+              }
+            ]
+          },
+          {
+            "name": "Scudo del Warp",
+            "id": "a1e0-159e-b50c-28fb",
+            "hidden": false,
+            "typeId": "d59e-df4b-630f-f185",
+            "typeName": "Reazione Psionica",
+            "characteristics": [
+              {
+                "name": "Innesco",
+                "$text": "Il Giocatore Reattivo può scegliere di dichiarare una Reazione Psionica Scudo del Warp all’inizio del Passaggio 3 di un Attacco a Distanza effettuato dal Giocatore Attivo che ha come bersaglio un’Unità che include almeno un Modello con il Tratto Tessifato",
+                "typeId": "4e6b-ebca-53df-fcf7"
+              },
+              {
+                "name": "Costo",
+                "$text": "Il Giocatore Reattivo deve spendere 1 punto della sua Assegnazione di Reazioni per dichiarare una Reazione Psionica Scudo del Warp; questo costo è pagato se la Prova di Volontà ha successo. Se la Prova di Volontà fallisce, il costo non è pagato.",
+                "typeId": "f25a-9ced-eb9b-4587"
+              },
+              {
+                "name": "Fulcro",
+                "$text": "il Fulcro di questa Reazione Psionica deve essere un Modello con il Tratto Tessifato sotto il controllo del Giocatore Reattivo e deve far parte dell’Unità bersaglio dell’Attacco a Distanza che ha innescato questa Reazione Psionica.",
+                "typeId": "0b45-591a-ee11-488e"
+              },
+              {
+                "name": "Bersaglio",
+                "$text": "l’Unità Bersaglio deve essere l’Unità di cui fa parte il Fulcro che è il bersaglio dell’Attacco a Distanza che ha innescato la Reazione",
+                "typeId": "cf1d-e201-caac-3d45"
+              },
+              {
+                "name": "Durata",
+                "$text": "se Manifestata con successo, gli effetti di questa Reazione Psionica durano fino alla fine della Sottofase in cui è stata dichiarata.",
+                "typeId": "daae-40ac-68e2-fa78"
+              },
+              {
+                "name": "Procedura",
+                "$text": "1. Una volta decisi il Fulcro e il Bersaglio, il Giocatore Controllante del Fulcro deve effettuare una Prova di Manifestazione.\n2. Se la Prova di Manifestazione ha successo, tutti i Modelli nell’Unità Bersaglio guadagnano un Tiro Mitigazione del Danno Ammantato (5+) contro qualsiasi ferita inflitta.\n3. Se la Prova di Manifestazione fallisce non ci sono ulteriori effetti.",
+                "typeId": "8d43-934e-e511-0cfd"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [],
+        "rules": [],
+        "selectionEntries": [],
+        "selectionEntryGroups": [],
+        "entryLinks": [],
+        "categoryLinks": [
+          {
+            "targetId": "da00-0000-0000-0001",
+            "id": "da00-0000-0000-0003",
+            "primary": false,
+            "name": "Tessifato"
+          }
+        ]
+      },
+      {
+        "name": "Estasi",
+        "id": "6aa2-27ff-e02c-4621",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Sussurratore",
+            "id": "cc54-4e86-347c-2c99",
+            "hidden": false,
+            "targetId": "afb6-1aff-2a08-20f2",
+            "type": "profile"
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Ammaliamento",
+            "id": "f64a-846b-655c-3ab5",
+            "hidden": false,
+            "typeId": "9dfb-2fa3-00e7-8cfd",
+            "typeName": "Potere Psionico",
+            "characteristics": [
+              {
+                "name": "Innesco",
+                "$text": "Il Giocatore Attivo può scegliere di Manifestare il Potere Psionico Ammaliamento in qualsiasi Fase.",
+                "typeId": "1be9-f118-1cf3-357e"
+              },
+              {
+                "name": "Fulcro",
+                "$text": "il Fulcro del Potere deve essere un Modello con il Tratto Sussurratore e deve essere Controllato dal Giocatore Attivo.",
+                "typeId": "3f2d-f6e7-e6d3-1f86"
+              },
+              {
+                "name": "Bersaglio",
+                "$text": "l’Unità Bersaglio deve essere un’Unità sotto il controllo del Giocatore Reattivo con almeno un Modello entro 18\" dal Fulcro e con Linea di Vista verso il Fulcro.",
+                "typeId": "2ba0-fbf8-ed6c-3770"
+              },
+              {
+                "name": "Durata",
+                "$text": "se Manifestato con successo, gli effetti di questo Potere Psionico sono risolti immediatamente e durano per la durata del Turno del Giocatore corrente.",
+                "typeId": "d7d5-5b31-5b37-66c4"
+              },
+              {
+                "name": "Procedura",
+                "$text": "1. Una volta decisi il Fulcro e l’Unità Bersaglio, il Giocatore Controllante dell’Unità Bersaglio deve effettuare una Prova di Resistenza. I Modelli senza Caratteristica Volontà sono considerati avere una Caratteristica Volontà base di 8 ai fini della risoluzione di questo Potere Psionico.\n2. Se la Prova di Resistenza è fallita, non può essere dichiarata alcuna Reazione per l’Unità Bersaglio se l’Unità che ha innescato la Reazione contiene Modelli con il Tratto Slaanesh.\n3. Se la Prova di Resistenza è superata non ci sono ulteriori effetti. Tuttavia, se la Prova di Resistenza è superata con un risultato di doppio, il Fulcro subisce Pericoli del Warp.",
+                "typeId": "3804-b2cf-9f1a-4ff0"
+              }
+            ]
+          },
+          {
+            "name": "Malignità",
+            "id": "bede-8362-1b85-c589",
+            "hidden": false,
+            "typeId": "7d31-7144-3b28-c850",
+            "typeName": "Arma Psionica a Distanza",
+            "characteristics": [
+              {
+                "name": "G",
+                "$text": "12",
+                "typeId": "6d86-f7c6-c184-8bf4"
+              },
+              {
+                "name": "PF",
+                "$text": "*",
+                "typeId": "99a5-a4b9-8862-5092"
+              },
+              {
+                "name": "FD",
+                "$text": "*",
+                "typeId": "ff4a-ab25-1be8-4545"
+              },
+              {
+                "name": "VP",
+                "$text": "*",
+                "typeId": "c8d6-d2ec-1344-07e3"
+              },
+              {
+                "name": "D",
+                "$text": "*",
+                "typeId": "e840-f63c-5bc4-27b3"
+              },
+              {
+                "name": "Regole Speciali",
+                "$text": "Malignità",
+                "typeId": "e87b-e7a3-5562-a456"
+              },
+              {
+                "name": "Tratti",
+                "$text": "Psionica",
+                "typeId": "a229-21ce-4177-c4b1"
+              }
+            ]
+          }
+        ],
+        "rules": [
+          {
+            "name": "Malignità",
+            "id": "3e96-1e50-5d01-4a17",
+            "description": "Dopo aver selezionato un’Unità Bersaglio per un attacco con questa Regola Speciale, ma prima di effettuare qualsiasi Tiro per Colpire, effettua prima una Prova di Volontà per il Modello che effettua l’attacco. Se la Prova è fallita, l’attacco termina immediatamente, e se viene ottenuto un risultato di doppio durante la Prova di Volontà, l’Unità attaccante subisce Pericoli del Warp. Se la Prova è superata, l’attaccante seleziona una singola arma a distanza da qualsiasi Modello nell’Unità Bersaglio. Il resto dell’attacco è quindi risolto usando PF, FD, VP, D e le Regole Speciali dell’arma selezionata. Se l’arma selezionata aveva le Regole Speciali Deflagrazione (X) o Sagoma, il PF di questo attacco è trattato come D6 invece del valore dell’arma selezionata, e l’attacco non usa le Regole Speciali Deflagrazione (X) o Sagoma e non viene posizionato alcun segnalino Deflagrazione o Sagoma.",
+            "hidden": false
+          }
+        ],
+        "selectionEntries": [],
+        "selectionEntryGroups": [],
+        "entryLinks": [],
+        "categoryLinks": [
+          {
+            "targetId": "da00-0000-0000-0002",
+            "id": "da00-0000-0000-0004",
+            "primary": false,
+            "name": "Sussurratore"
+          }
+        ]
       }
     ],
     "catalogueLinks": [
@@ -1491,6 +1735,16 @@
       {
         "name": "Maligno",
         "id": "fd99-2f5a-6c86-3245",
+        "hidden": false
+      },
+      {
+        "name": "Tessifato",
+        "id": "da00-0000-0000-0001",
+        "hidden": false
+      },
+      {
+        "name": "Sussurratore",
+        "id": "da00-0000-0000-0002",
         "hidden": false
       }
     ],
@@ -1605,6 +1859,34 @@
         "typeName": "Reazione Psionica",
         "hidden": false,
         "id": "e590-9996-7a9e-e74a"
+      },
+      {
+        "name": "Tessifato",
+        "id": "5551-2eee-e6b4-094b",
+        "hidden": false,
+        "typeId": "d5a9-9164-1e30-7a35",
+        "typeName": "Tratti",
+        "characteristics": [
+          {
+            "name": "Descrizione",
+            "$text": "",
+            "typeId": "d5eb-0b8b-0f26-6233"
+          }
+        ]
+      },
+      {
+        "name": "Sussurratore",
+        "id": "afb6-1aff-2a08-20f2",
+        "hidden": false,
+        "typeId": "d5a9-9164-1e30-7a35",
+        "typeName": "Tratti",
+        "characteristics": [
+          {
+            "name": "Descrizione",
+            "$text": "",
+            "typeId": "d5eb-0b8b-0f26-6233"
+          }
+        ]
       }
     ],
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
@@ -1613,7 +1895,7 @@
     "name": "Psionica",
     "gameSystemId": "sys-b976-0013-2f97-437b",
     "gameSystemRevision": 2,
-    "revision": 21,
+    "revision": 22,
     "battleScribeVersion": 2.03,
     "authorContact": "https://github.com/tmigliorini/horus-heresy-3rd-edition-ita/issues",
     "authorUrl": "https://github.com/tmigliorini/horus-heresy-3rd-edition-ita",

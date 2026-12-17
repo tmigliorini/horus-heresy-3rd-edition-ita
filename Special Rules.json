@@ -1102,6 +1102,24 @@
         "name": "Tattiche di Squadrone",
         "id": "ca00-0000-0000-0010",
         "hidden": false
+      },
+      {
+        "name": "Muschio Soporifero",
+        "id": "cdb4-49d4-88d7-a2c6",
+        "hidden": false,
+        "description": "**Le Unità nemiche in Combattimento con un’Unità con questa Regola Speciale devono superare una Prova di Volontà prima che venga selezionata un’opzione di Conseguenze per esse.**\n\n\nSe un Combattimento include Modelli con questa Regola Speciale, il Giocatore Controllante può scegliere che il Giocatore Avversario debba effettuare una Prova di Volontà per ciascuna delle sue Unità nel Combattimento selezionato, prima di selezionare qualsiasi opzione di Conseguenze per l’Unità. Se la Prova di Volontà è superata, il Giocatore può selezionare un’opzione di Conseguenze normalmente. Se la Prova di Volontà è fallita, il Giocatore deve selezionare Mantenere la Posizione. Nota che se un’Unità contiene Modelli con lo Status In Rotta, deve comunque essere effettuata una Prova di Volontà per quell’Unità. Se la Prova è superata, l’Unità deve Ripiegare e se la Prova è fallita l’Unità deve Mantenere la Posizione, ma i Modelli mantengono lo Status In Rotta, indipendentemente dal risultato."
+      },
+      {
+        "name": "Convocatori",
+        "id": "ba1c-33d2-1061-4528",
+        "hidden": false,
+        "description": "**Gli Psionici possono essere selezionati come Nodi per modificare il valore di Linea (X) posseduto da Unità amiche o nemiche.**\n\n\nAll’inizio di ogni Sottofase di Vittoria, il Giocatore Controllante di almeno un Modello sul Campo di Battaglia con questa Regola Speciale può nominare un’Unità amica o nemica. Il Giocatore Controllante deve poi selezionare un Nodo. Un Nodo deve essere un Modello amico con sia il Tratto Psionico che questa Regola Speciale, che non sia già stato selezionato come Nodo durante questo Turno di Battaglia e che non sia Bloccato in Combattimento o sotto l’effetto di alcuno Status Tattico, ed effettuare una Prova di Volontà usando la Caratteristica Volontà del Nodo. Se la Prova di Volontà ha successo, tutti i Modelli nell’Unità nominata perdono qualsiasi versione della Regola Speciale Avanguardia (X) che possiedono e guadagnano la Regola Speciale Linea (1), oppure vedono modificato di +1, fino a un massimo di Linea (3), il valore di qualsiasi versione della Regola Speciale Linea (X) che già possiedono, fino alla fine della Sottofase di Vittoria corrente. Il Giocatore Controllante può quindi selezionare un nuovo Nodo e ripetere il procedimento.\n\n\nSe la Prova di Volontà è fallita, il Nodo subisce D3 ferite contro cui non possono essere effettuati Tiri Salvezza o Tiri Mitigazione del Danno, ma i Tiri Invulnerabili possono essere effettuati normalmente. Inoltre, i Modelli nemici nell’Unità nominata possono vedere modificato di -1, fino a un minimo di 0, il valore di qualsiasi variante della Regola Speciale Linea (X) che possiedono, e non possono vedere modificato positivamente il valore di alcuna variante della Regola Speciale Linea (X) che possiedono fino alla fine della Sottofase di Vittoria corrente."
+      },
+      {
+        "name": "Edonisti",
+        "id": "9b7e-edb4-353c-3a3e",
+        "hidden": false,
+        "description": "**I Modelli con questa Regola Speciale guadagnano o migliorano Linea (X) quando le Unità nemiche vicine sono affette da Status Tattici.**\n\n\nAll’inizio di ogni propria Sottofase di Vittoria come Giocatore Attivo, il Giocatore Controllante può nominare un’Unità amica che contiene solo Modelli con questa Regola Speciale. Per ogni Status Tattico tra Inchiodato, Stordito, Soppresso o In Rotta applicato a qualsiasi Unità nemica entro 18\" e Linea di Vista dall’Unità amica nominata e che non abbia il Tipo Veicolo, l’Unità amica nominata perde qualsiasi variante della Regola Speciale Avanguardia (X) e guadagna la Regola Speciale Linea (1) per la durata della Sottofase di Vittoria, oppure modifica di +1, fino a un massimo di Linea (3), il valore di qualsiasi variante della Regola Speciale Linea (X) che possiede."
       }
     ],
     "sharedSelectionEntries": [],
@@ -1112,7 +1130,7 @@
     "name": "Regole Speciali",
     "gameSystemId": "sys-b976-0013-2f97-437b",
     "gameSystemRevision": 1,
-    "revision": 35,
+    "revision": 36,
     "battleScribeVersion": 2.03,
     "type": "catalogue",
     "authorName": "The4D6",
