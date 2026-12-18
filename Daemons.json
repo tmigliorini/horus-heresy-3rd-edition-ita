@@ -6,7 +6,7 @@
     "gameSystemId": "sys-b976-0013-2f97-437b",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 1,
+    "revision": 2,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "authorContact": "https://github.com/tmigliorini/horus-heresy-3rd-edition-ita/issues",
@@ -138,11 +138,11 @@
         "type": "selectionEntry",
         "categoryLinks": [
           {
-            "name": "Generale",
+            "name": "Sovrano della Guerra",
             "id": "6472-8922-73b1-e53e",
             "hidden": false,
             "primary": true,
-            "targetId": "22ee-7208-4089-b005"
+            "targetId": "a46f-a465-0ead-d6b8"
           }
         ],
         "infoLinks": [],
@@ -161,11 +161,11 @@
         "type": "selectionEntry",
         "categoryLinks": [
           {
-            "name": "Generale",
+            "name": "Sovrano della Guerra",
             "id": "50f5-721c-079a-88f6",
             "hidden": false,
             "primary": true,
-            "targetId": "22ee-7208-4089-b005"
+            "targetId": "a46f-a465-0ead-d6b8"
           }
         ],
         "infoLinks": [],
